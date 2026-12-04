@@ -18,7 +18,29 @@ Each skill folder has a `SKILL.md` (the skill itself) and a `tesztek/` folder (t
 
 ## Usage
 
-The skills work with the AI assistant of the student's choice (for example claude.ai). A detailed guide is coming soon.
+The skills work with the AI assistant of the student's choice (for example claude.ai).
+
+### Download
+
+Each skill can be downloaded as a ZIP file from the latest release:
+
+- [opre-kurzusinfo.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-kurzusinfo.zip): course organisation
+- [opre-fogalmak.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-fogalmak.zip): the course glossary
+- [opre-zh-teszt.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-zh-teszt.zip): practice tests for the first part of the midterm (ZH)
+
+Each ZIP file contains the skill folder: the `SKILL.md` and the `tesztek/` folder.
+
+### Uploading to your AI assistant
+
+You can upload the ZIP files to AI systems that support uploading skills:
+
+- **claude.ai:** upload the ZIP file in the settings, under skills.
+- **Gemini (gemini.google.com):** Settings > Skills > Upload. Gemini accepts a `SKILL.md` file or a skill folder: unzip the file and upload the folder. Uploading works on the web only.
+- **ChatGPT:** skills can be uploaded only on the Business, Enterprise, Healthcare and Edu plans.
+
+If your system doesn't support uploading skills (for example in a phone app or on a free plan), unzip the file, attach the `SKILL.md` to the chat and ask the AI to follow it in its answers.
+
+After uploading, run the self-check (see below) to see whether the skill works reliably in your AI system. A detailed guide to the other ways of installing (for example the marketplace) is coming soon.
 
 ## Self-check: does the skill work reliably in your AI system?
 

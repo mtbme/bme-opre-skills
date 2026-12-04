@@ -6,6 +6,10 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- README (both languages), "Használat" / "Usage": download links to the skill ZIP files of the latest release, and how to upload them to claude.ai, Gemini and ChatGPT, or attach the `SKILL.md` where uploading isn't supported.
+
 ## [0.1.0] - 2026-12-04
 
 ### Added
