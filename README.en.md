@@ -39,7 +39,7 @@ AI models behave differently: the same skill can give accurate answers in one sy
 | opre-zh-teszt (knowledge as of 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (22/33; the scoring answers had no per-item table, and it gave a wrong score in the 8.5-point edge case; grader: Claude Opus 5.5, checked by hand) |
 | opre-kurzusinfo (knowledge as of 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (92/98; required details missing, no made-up information; grader: Claude Opus 5.5, checked by hand) |
 | opre-fogalmak (knowledge as of 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (42/45; grader: Claude Opus 5.5, checked by hand) |
-| opre-zh-teszt (knowledge as of 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **failed** (30/33; the scores were right, but the per-chapter tally and the chapters to review were wrong in several cases; grader: Claude Opus 5.5, checked by script) |
+| opre-zh-teszt (knowledge as of 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **failed** (30/33; the tables were right, but it miscounted from them in three cases, once giving the wrong result: "nem felelt meg" instead of "feltételes (8 pont)"; grader: Claude Opus 5.5, checked by script) |
 
 A result applies to the version of the skill we tested. If a new version has come out since, or you use a different model, run the test yourself. If a system failed, don't base decisions on the skill's answers there; in particular, don't rely on opre-zh-teszt's scoring in ChatGPT. (In the ChatGPT test, it read the skill from GitHub, not from an attached file.)
 

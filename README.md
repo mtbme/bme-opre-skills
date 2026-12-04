@@ -37,7 +37,7 @@ Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pont
 | opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (22/33; a pontozásnál hiányzott a tételes táblázat, és a 8,5 pontos határesetben hibás pontszámot adott; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (92/98; kötelező részletek hiányoztak, kitalált adat nem volt; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-fogalmak (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (42/45; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **nem felelt meg** (30/33; a pontszámok helyesek, de a fejezetenkénti bontás és az átismétlendő fejezetek több esetben hibásak; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **nem felelt meg** (30/33; a táblázatok helyesek, de három esetben hibásan számolt belőlük, egyszer téves eredménnyel: „nem felelt meg” a „feltételes (8 pont)” helyett; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
 
 Egy eredmény a skillnek arra a változatára érvényes, amelyet teszteltünk. Ha azóta új változat jelent meg, vagy más modellt használsz, futtasd le magad a tesztet. Ha egy rendszer „nem felelt meg” eredményt kapott, abban a rendszerben ne a skill válaszai alapján dönts; különösen az opre-zh-teszt pontozására ne hagyatkozz ChatGPT-ben. (A ChatGPT-tesztben a skillt a GitHubról olvasta be, nem csatolt fájlként.)
 
