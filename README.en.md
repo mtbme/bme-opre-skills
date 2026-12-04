@@ -18,19 +18,12 @@ Each skill folder has a `SKILL.md` (the skill itself) and a `tesztek/` folder (t
 
 ## Usage
 
-The skills work with the AI assistant of the student's choice (for example claude.ai).
+The skills work with the AI assistant of the student's choice (for example claude.ai). You can upload the skill's SKILL.md as a file.  
+Some agents can also install the skills when given the repo URL.  
 
-### Uploading to your AI assistant
+**IMPORTANT** A skill URL pasted into the chat usually doesn't work, because the models download only part of the content.
 
-You can upload the ZIP files to AI systems that support uploading skills:
-
-- **claude.ai:** upload the ZIP file in the settings, under skills.
-- **Gemini (gemini.google.com):** Settings > Skills > Upload. Gemini accepts a `SKILL.md` file or a skill folder: unzip the file and upload the folder. Uploading works on the web only.
-- **ChatGPT:** skills can be uploaded only on the Business, Enterprise, Healthcare and Edu plans.
-
-If your system doesn't support uploading skills (for example in a phone app or on a free plan), unzip the file, attach the `SKILL.md` to the chat and ask the AI to follow it in its answers.
-
-After uploading, run the self-check (see below) to see whether the skill works reliably in your AI system. A detailed guide to the other ways of installing (for example the marketplace) is coming soon.
+After uploading, run the self-check (see below) to see whether the skill works reliably in your AI system.
 
 ## Self-check: does the skill work reliably in your AI system?
 

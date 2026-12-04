@@ -9,7 +9,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 - README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 failed on all three skills (opre-zh-teszt 22/33, opre-kurzusinfo 92/98, opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
-- README (both languages), "Használat" / "Usage": how to upload the skill ZIP files to claude.ai, Gemini and ChatGPT, or attach the `SKILL.md` where uploading isn't supported.
+- README (both languages), "Használat" / "Usage": upload the skill's `SKILL.md` as a file, or let an agent install the skills from the repo URL; a skill URL pasted into the chat usually doesn't work, because the models download only part of it.
 - README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4, failed (30/33; right scores, wrong per-chapter tallies and chapters to review).
 - `TESTING.md`: log of both Gemini runs (one invalid, because a pasted link loaded only the start of `SKILL.md`) and of the Claude Sonnet 5.5 rerun.
 
