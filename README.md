@@ -83,6 +83,10 @@ Ha egy skill hibásan működik, elavult információt ad, vagy hibát találsz 
 
 A repó nyilvános: az issue-kba és a pull requestekbe ne írj személyes adatot (név, Neptun-kód, saját pontszám vagy jegy).
 
+## Hasznos volt?
+
+Adj egy ⭐-ot a repónak a GitHubon!
+
 ## Licenc
 
 [CC BY-SA 4.0](LICENSE): Creative Commons Nevezd meg! – Így add tovább! 4.0 Nemzetközi licenc.

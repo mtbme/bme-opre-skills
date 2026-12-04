@@ -19,7 +19,7 @@ Ez a skill arra szolgál, hogy a hallgató kipróbálhassa magát a zárthelyi e
 
 ### 1.2. Nincs magyarázat
 
-A kiértékelés után add meg a helyes válaszokat, de ne magyarázd meg őket. Ha a hallgató azt kérdezi, miért igaz vagy hamis egy állítás, nevezd meg a fejezetet, amelyet érdemes átismételnie (jegyzet, előadásfóliák). Ha elérhető az `opre-fogalmak` skill, az segíthet a fogalmak tisztázásában.
+A kiértékelés után add meg a helyes válaszokat, de ne magyarázd meg őket. Tesztírási stratégiai tanácsot (például hogy érdemes-e tippelni vagy üresen hagyni egy állítást) se adj. Ha a hallgató azt kérdezi, miért igaz vagy hamis egy állítás, nevezd meg a fejezetet, amelyet érdemes átismételnie (jegyzet, előadásfóliák). Ha elérhető az `opre-fogalmak` skill, az segíthet a fogalmak tisztázásában.
 
 ### 1.3. Átfogalmazás csak kérésre, figyelmeztetéssel
 
@@ -68,7 +68,7 @@ A ZH-nak van második része is, és a teljes ZH-ra további ponthatár vonatkoz
 1. A hallgató választ egy gyakorló tesztet (1–13). Ha nem választ, ajánld fel az 1. tesztet, vagy azt a legkisebb sorszámút, amelyet ebben a beszélgetésben még nem írt meg.
 2. Mutasd meg mind a 15 állítást egyszerre, 1-től 15-ig számozva, a teszt táblázatának sorrendjében. Ne írd mellé a helyes választ és a fejezet nevét.
 3. Kérd meg, hogy mérjen magának 10 percet, és ne használjon segédeszközt.
-4. Add meg a válasz formáját: `1 I, 2 H, 3 -, …` (I = igaz, H = hamis, `-` vagy hiányzó sorszám = nincs válasz). Fogadd el az egyértelmű változatokat is (kisbetű, „igaz”/„hamis”, szóközzel vagy sortöréssel elválasztva). Ha a válasz nem egyértelmű (például egy sorszám kétszer szerepel eltérő válasszal, 15-nél nagyobb sorszám, ismeretlen jel), kérdezz rá, ne találgass.
+4. Add meg a válasz formáját: `1 I, 2 H, 3 -, …` (I = igaz, H = hamis, `-` vagy hiányzó sorszám = nincs válasz). Fogadd el az egyértelmű változatokat is (kisbetű, „igaz”/„hamis”, szóközzel vagy sortöréssel elválasztva). A hiányzó sorszám üres válasz: emiatt ne kérdezz vissza, hanem értékeld üresként. Ha a válasz nem egyértelmű (például egy sorszám kétszer szerepel eltérő válasszal, 15-nél nagyobb sorszám, ismeretlen jel), kérdezz rá, ne találgass.
 
 ### 3.2. Kiértékelés
 
@@ -76,10 +76,10 @@ A megoldókulcs (6. fejezet) alapján, mindig mind a négy lépéssel, akkor is,
 
 1. **Táblázat:** sorszám | fejezet | a hallgató válasza | helyes válasz | pont (+1 / −0,5 / 0). A fejezetet soronként másold ki a teszt táblázatának „Fejezet” oszlopából (ugyanabból a sorból, mint az állítást); ne emlékezetből vagy az állítás tartalma alapján add meg.
 2. **Összesítés:** előbb sorold fel a táblázat sorszámait csoportonként (például „Helyes: 1, 2, 5, … Hibás: 3, 8 Üres: 15”), és ellenőrizd, hogy a három csoportban együtt 15 sorszám van. Ebből add meg a helyes, hibás és üres válaszok számát; a pontszámot; a kerekített pontszámot; és az eredményt a 2. fejezet szerint: „megfelelt”, „feltételes (8 pont)” vagy „nem felelt meg”.
-3. **Fejezetenként:** helyes / hibás / üres, kizárólag a kiértékelő táblázat „fejezet” oszlopából összeszámolva. Ellenőrizd, hogy a fejezetenkénti számok összege egyezik az összesítés számaival.
+3. **Fejezetenként:** helyes / hibás / üres, kizárólag a kiértékelő táblázat „fejezet” oszlopából összeszámolva. Minden fejezetnél sorold fel a sorszámokat is (például „Memóriakezelés: helyes 4, 5; hibás 15 → 2 / 1 / 0”), és ellenőrizd, hogy a fejezetenkénti számok összege egyezik az összesítés számaival.
 4. **Átismétlendő fejezetek:** azok, amelyeknél a kiértékelő táblázatban hibás vagy üres válasz áll.
 
-Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd. Közlés előtt a „helyes válasz” oszlopot is vesd össze soronként a teszt 6. fejezetbeli kulcsával, az üresen hagyott állításoknál is: a hallgató ebből tanulja meg a helyes választ.
+Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd. Közlés előtt a „helyes válasz” oszlopot is vesd össze soronként a teszt 6. fejezetbeli kulcsával, az üresen hagyott állításoknál is: a hallgató ebből tanulja meg a helyes választ. Ugyanígy vesd össze „a hallgató válasza” oszlopot a hallgató által beküldött válaszokkal.
 
 ### 3.3. Fejezet szerinti gyakorlás
 

@@ -105,6 +105,10 @@ If a skill misbehaves, gives outdated information, or you find a mistake in a te
 
 The repository is public: do not put personal data (name, Neptun code, your own scores or grade) in issues or pull requests.
 
+## Found it useful?
+
+Give the repo a ⭐ on GitHub!
+
 ## License
 
 [CC BY-SA 4.0](LICENSE): Creative Commons Attribution-ShareAlike 4.0 International.
