@@ -79,7 +79,7 @@ A megoldókulcs (6. fejezet) alapján:
 3. **Fejezetenként:** helyes / hibás / üres, kizárólag a kiértékelő táblázat „fejezet” oszlopából összeszámolva.
 4. **Átismétlendő fejezetek:** azok, amelyeknél a kiértékelő táblázatban hibás vagy üres válasz áll.
 
-Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd.
+Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd. Közlés előtt a „helyes válasz” oszlopot is vesd össze soronként a teszt 6. fejezetbeli kulcsával, az üresen hagyott állításoknál is: a hallgató ebből tanulja meg a helyes választ.
 
 ### 3.3. Fejezet szerinti gyakorlás
 

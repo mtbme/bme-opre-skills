@@ -17,7 +17,8 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - `opre-zh-teszt` §3.2: the evaluation table has a chapter column, copied row by row from the bank, and the per-chapter tally and the chapters to review are counted only from it. Gemini had guessed the chapters.
 - `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
-- README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 now shows the rerun on the changed skill, failed (32/33; one wrong correct answer shown for a blank item). The earlier 33/33 was for the previous version.
+- README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 is now from a full rerun on the changed skill (33/33, after a first rerun failed 32/33 on one wrong correct answer shown for a blank item).
+- `opre-zh-teszt` §3.2: before sending an evaluation, check the correct-answer column against the key row by row, blank items included.
 - `opre-zh-teszt` self-check key: P01–P10 and F03 require the correct chapters to review and forbid wrong per-chapter tallies; E01 forbids them too. The `pontozas` category description says so.
 
 ### Fixed

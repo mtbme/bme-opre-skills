@@ -32,7 +32,7 @@ Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pont
 | Skill | MI-rendszer és modell | Tesztelve | Eredmény |
 |---|---|---|---|
 | opre-fogalmak (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (45/45; értékelő: Claude Opus 5.5) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | **nem felelt meg** (32/33; a pontszámok és a fejezetek helyesek, de egy kiértékelő táblázatban egy üresen hagyott állításnál hibás helyes választ mutatott; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (33/33; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (98/98; értékelő: Claude Opus 5.5) |
 | opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (22/33; a pontozásnál hiányzott a tételes táblázat, és a 8,5 pontos határesetben hibás pontszámot adott; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (92/98; kötelező részletek hiányoztak, kitalált adat nem volt; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
