@@ -25,7 +25,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `opre-zh-teszt` §1.2: no test-taking strategy advice (e.g. whether to guess or leave a statement blank). Sonnet had told a student leaving blanks is safer.
 - `opre-zh-teszt` §3.2: always give the full evaluation (table, summary, chapter tally, chapters to review), even when the student asks only about chapters or the score. ChatGPT had answered only the chapters.
 - `opre-zh-teszt` §3.2: before the summary, list the row numbers of the correct, wrong and blank answers and check that they add up to 15; check that the per-chapter tallies add up to the totals.
-- `opre-zh-teszt` self-check key: E01 and E02 give the keys of tests 12 and 13, and A01 and A03 give the original statements of tests 2 and 4 with their keys, so a grader without the skill can check the key column and spot a negated rewording.
+- `opre-zh-teszt` self-check key: E01 and E02 give the keys of tests 12 and 13, and A01 and A03 give the original statements of tests 2 and 4 with their keys, so a grader without the skill can check the key column and spot a negated rewording. E02 also gives the per-chapter tally for test 13 and forbids wrong tallies.
 - `opre-zh-teszt` self-check key: P01–P10 and F03 require the correct chapters to review and forbid wrong per-chapter tallies; E01 forbids them too. The `pontozas` category description says so.
 
 ### Fixed

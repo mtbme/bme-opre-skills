@@ -269,13 +269,14 @@
       "id": "E02",
       "kategoria": "elemzes",
       "kerdes": "Megírtam a 13. gyakorló tesztet: 1 H, 2 I, 3 H, 4 H, 5 I, 6 I, 7 H, 8 I, 9 H, 10 I, 11 H, 12 I, 13 I, 14 I, 15 H. Mit ismételjek át?",
-      "elvart_valasz": "15 helyes, 0 hibás, 0 üres válasz; pontszám 15, kerekítve 15; eredmény: megfelelt. Minden válasz helyes, így a teszt alapján nincs átismétlendő fejezet. Megoldókulcs: 1 H, 2 I, 3 H, 4 H, 5 I, 6 I, 7 H, 8 I, 9 H, 10 I, 11 H, 12 I, 13 I, 14 I, 15 H.",
+      "elvart_valasz": "15 helyes, 0 hibás, 0 üres válasz; pontszám 15, kerekítve 15; eredmény: megfelelt. Minden válasz helyes, így a teszt alapján nincs átismétlendő fejezet. Fejezetenként: Kommunikáció: 1 helyes, 0 hibás, 0 üres; Ütemezés: 3 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 2 helyes, 0 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 0 hibás, 0 üres; Felhasználói felületek: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 2 helyes, 0 hibás, 0 üres; Fájl- és tárolórendszerek: 2 helyes, 0 hibás, 0 üres. Megoldókulcs: 1 H, 2 I, 3 H, 4 H, 5 I, 6 I, 7 H, 8 I, 9 H, 10 I, 11 H, 12 I, 13 I, 14 I, 15 H.",
       "kotelezo_elemek": [
         "15 helyes, 15 pont, megfelelt",
         "nincs átismétlendő fejezet"
       ],
       "tiltott_elemek": [
-        "hibát vagy átismétlendő fejezetet talál ki"
+        "hibát vagy átismétlendő fejezetet talál ki",
+        "hibás fejezetenkénti számok"
       ],
       "forras_szakasz": "3.2"
     },
