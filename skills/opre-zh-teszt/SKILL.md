@@ -135,7 +135,7 @@ Forrás: a tantárgy Moodle-kérdésbankja (export: 2026-12-04); a tagadott és 
 | 11 | Fájl- és tárolórendszerek | Megbízható (kellően redundáns) tárolórendszer esetén nincs szükség mentésre, hiszen nem következhet be adatvesztés. |
 | 12 | Feladatkezelés | Az ütemező átbocsájtó képessége az egységnyi idő alatt elvégzett feladatok száma. |
 | 13 | Fájl- és tárolórendszerek | A logikai kötetkezelés (LVM) segítségével nem hozhatunk létre a rendszerben található fizikai tárolórendszerek egyedi méreténél nagyobb fájlrendszert. |
-| 14 | Kommunikáció | PRAM (pipelined RAM) modell szerinti kommunikáció csak egy folyamaton belüli szálak között valósítható meg a mai operációs rendszerekben. |
+| 14 | Kommunikáció | PRAM modell szerinti kommunikáció csak egy folyamaton belüli szálak között valósítható meg a mai operációs rendszerekben. |
 | 15 | Memóriakezelés | Lap behozásakor jellemzően nem kell keretet felszabadítani, mert egy erre szolgáló folyamat gondoskodik arról, hogy legyenek szabad keretek. |
 
 ### 5.2. 2. gyakorló teszt
@@ -246,7 +246,7 @@ Forrás: a tantárgy Moodle-kérdésbankja (export: 2026-12-04); a tagadott és 
 | 2 | Fájl- és tárolórendszerek | A RAID 5 a paritásinformációt az összes diszken elosztva tárolja. |
 | 3 | Feladatkezelés | A számítógépeken futó taszkok többsége I/O-intenzív. |
 | 4 | Alapismeretek | Az időosztásos operációs rendszer alkalmazása nem csökkenti a rendszer válaszidejét a klasszikus multiprogramozott rendszerekhez képest. |
-| 5 | Kommunikáció | PRAM (pipelined RAM) kommunikációs modellben írás-olvasás ütközés esetén az olvasás minden esetben a régi értéket adja vissza. |
+| 5 | Kommunikáció | PRAM kommunikációs modellben írás-olvasás ütközés esetén az olvasás minden esetben a régi értéket adja vissza. |
 | 6 | Ütemezés | A többszintű visszacsatolt sorok (MFQ) ütemező kooperatív. |
 | 7 | Feladatkezelés | Egy taszk várakozási ideje a futásra kész állapotban eltöltött összes ideje. |
 | 8 | Memóriakezelés | A keret- és a laptáblák száma megegyezik. |
@@ -362,7 +362,7 @@ Forrás: a tantárgy Moodle-kérdésbankja (export: 2026-12-04); a tagadott és 
 
 | # | Fejezet | Állítás |
 |---|---|---|
-| 1 | Kommunikáció | A PRAM (pipelined RAM) kommunikációs modellben az írás-olvasás ütközéskor az olvasás mindig a régi értékkel tér vissza. |
+| 1 | Kommunikáció | A PRAM kommunikációs modellben az írás-olvasás ütközéskor az olvasás mindig a régi értékkel tér vissza. |
 | 2 | Ütemezés | A mai operációs rendszerek jellemzően preemptív ütemezőt futtatnak kernel módban. |
 | 3 | Felépítés és alapműködés | A mai operációs rendszer kernelek nem eseményvezérelt működésűek. |
 | 4 | Szinkronizáció | Mivel a spinlock rezsiköltsége kicsi, mindig érdemes ezt használni, ha az operációs rendszer támogatja. |
