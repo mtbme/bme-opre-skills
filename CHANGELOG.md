@@ -28,6 +28,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - `opre-kurzusinfo`: the lab-combination rule now says to state a level order unambiguously ("előbb L1, aztán L2"), after a self-check answer wrote "L1 előtt L2" (which means L2 comes first).
 - `opre-kurzusinfo`: two new rules. An answer to a question with a false premise starts with "Nem" (no "majdnem" or "lényegében"). When only the total ZH score is known, the answer asks about the first part and the plus points and says that plus points can raise the grade.
+- `opre-kurzusinfo` §5 (self-check): now the same two-AI procedure as the README and the other skills. The tested AI only answers; a different AI grades. The skill no longer grades its own answers.
 
 ### Fixed
 

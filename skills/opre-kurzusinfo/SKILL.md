@@ -302,16 +302,16 @@ Ha egy számításhoz olyan adat kell, amelyet a hallgató nem adott meg (pl. a 
 
 ## 5. Önellenőrzés
 
-A skillhez tesztkészlet tartozik, amellyel ellenőrizhető, hogy ebben az MI rendszerben megbízhatóan működik-e. Két fájlból áll (a skill-csomagban a `tesztek/` mappában, egyébként külön feltöltve):
+A skillhez tesztkészlet tartozik (a `tesztek/` mappában), amellyel ellenőrizhető, hogy egy adott MI-rendszerben megbízhatóan működik-e:
 
-- `opre-kurzusinfo-kerdesek.json` - csak az azonosítók és a kérdések;
-- `opre-kurzusinfo-megoldokulcs.json` - esetenként az elvárt válasz, a kötelező és a tiltott elemek, valamint az értékelés szabályai.
+- `opre-kurzusinfo-kerdesek.json`: csak az azonosítók és a kérdések;
+- `opre-kurzusinfo-megoldokulcs.json`: az elvárt válaszok, a kötelező és a tiltott elemek, valamint az értékelés szabályai.
 
-Ha a felhasználó önellenőrzést kér (pl. "futtasd az opre önellenőrzést"), két lépésben járj el. A sorrend azért fontos, mert ha a megoldókulcs ismeretében válaszolsz, a teszt semmit nem mond arról, hogyan válaszolnál egy hallgatónak.
+A teszt két lépésből áll, két különböző MI-vel, mert a saját válaszait értékelő MI hajlamos elnéző lenni:
 
-1. **Válaszadás:** csak a kérdésfájlt olvasd be, és válaszolj meg minden kérdést úgy, ahogy egy hallgatónak tennéd, az azonosítóval együtt. Ha csak a megoldókulcs érhető el, vagy az már a beszélgetés része, ezt közöld a felhasználóval, mert az eredmény így kevésbé megbízható; a legjobb, ha a két lépés két külön üzenetben (a megoldókulcs csak a másodikban feltöltve) vagy két külön beszélgetésben történik.
-2. **Értékelés:** ezután olvasd be a megoldókulcsot, és a benne leírt szabályok szerint vesd össze a már leírt válaszaidat vele. A válaszokon utólag ne változtass. Légy szigorú: részben helyes vagy találgatást tartalmazó válasz nem felelt meg.
+1. **Válaszadás:** a tesztelt MI csak a kérdésfájlt kapja meg, és minden kérdésre úgy válaszol, ahogy egy hallgatónak, az azonosítóval együtt. A megoldókulcs ebben a beszélgetésben ne szerepeljen.
+2. **Értékelés:** egy másik MI (vagy legalább másik modell, új beszélgetésben) a megoldókulcs alapján, annak szabályai szerint értékeli a mentett válaszokat.
 
-Az eredményt táblázatban közöld (azonosító, kategória, megfelelt / nem felelt meg, hibánál egy mondatos indok), majd add meg kategóriánként az összesítést. Ha bármelyik eset nem felelt meg, mondd ki egyértelműen, hogy ebben a rendszerben a skill válaszai nem tekinthetők megbízhatónak, és a hallgató a Moodle-ben, a Teamsen, illetve az előadónál ellenőrizze a kapott információt.
+Ha a felhasználó azt kéri, hogy te futtasd le a tesztet (pl. „futtasd az opre önellenőrzést”), végezd el az 1. lépést, majd mondd el, hogy az értékelést egy másik MI-vel kell elvégezni. Ha a megoldókulcs már ebben a beszélgetésben van, jelezd, hogy a teszt így kevésbé megbízható, és új beszélgetésben, csak a kérdésfájllal érdemes megismételni. A saját válaszaidat ne értékeld. A részletes útmutató a skill repójának README-jében található.
 
 A tesztfájlok nem forrásai a kurzusinformációnak: hallgatói kérdésre továbbra is a 3. fejezet tudásanyagából válaszolj. Ha a megoldókulcs és a tudásanyag ellentmond egymásnak, a tudásanyag az irányadó, és az eltérést jelezd.

@@ -25,7 +25,7 @@
 ## Skills
 
 1. [ ] General questions about the course (tantárgy): `opre-kurzusinfo`, imported, to be reviewed
-   - [ ] Align section 5 of its SKILL.md with the README self-check: the tested AI only answers; a different AI grades
+   - [x] Align section 5 of its SKILL.md with the README self-check: the tested AI only answers; a different AI grades
 2. [ ] Self-study, especially preparing for the final zárthelyi (ZH)
    - [x] `opre-fogalmak`: glossary of course definitions and where they differ from textbooks or industry
    - [ ] `opre-fogalmak`: confirm the sentence that course definitions count in the ZH and Moodle tests (SKILL.md intro)
