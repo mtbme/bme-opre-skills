@@ -19,6 +19,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
 - README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 is now from a full rerun on the changed skill (33/33, after a first rerun failed 32/33 on one wrong correct answer shown for a blank item).
 - `opre-zh-teszt` §3.2: before sending an evaluation, check the correct-answer column against the key row by row, blank items included.
+- `opre-zh-teszt` self-check key: E01 and E02 give the keys of tests 12 and 13, and A01 and A03 give the original statements of tests 2 and 4 with their keys, so a grader without the skill can check the key column and spot a negated rewording.
 - `opre-zh-teszt` self-check key: P01–P10 and F03 require the correct chapters to review and forbid wrong per-chapter tallies; E01 forbids them too. The `pontozas` category description says so.
 
 ### Fixed

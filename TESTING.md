@@ -139,6 +139,5 @@ Then:
 ## Known gaps
 
 - Only Claude models (in Claude Code) have passed so far. Three ChatGPT (GPT-6) runs failed (opre-fogalmak 42/45, opre-kurzusinfo 92/98, opre-zh-teszt 22/33) and were not run per the README; rerun it with the skill attached and web access off. Gemini (Gemini 4) failed opre-zh-teszt (30/33, wrong chapter tallies); the other two skills are untested there. A claude.ai run and other AI systems are still to do (see [TODO.md](TODO.md)).
-- The opre-zh-teszt key can't fully check E01/E02 (no keys for tests 12 and 13 in `elvart_valasz`) or A01/A03 (no original statements to compare a rewording with).
 - A link to `SKILL.md` pasted into a chat is not enough: the AI's page fetch may keep only the start of the file (Gemini kept ~11.5k characters).
 - The tests check behaviour against the skill, not the skill against the course materials. A wrong fact copied into both the skill and its key will pass. Content errors are caught by instructor review.
