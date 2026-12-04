@@ -1,0 +1,34 @@
+# Changelog
+
+All notable changes to this project are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- Repository skeleton: README, CHANGELOG, TODO, .gitignore.
+- CC BY-SA 4.0 license.
+- English README (`README.en.md`), linked from the top of `README.md`.
+- `opre-kurzusinfo` skill (course organisation info), imported from the earlier skillset, with its self-check tests in `tesztek/`.
+- README: self-check guide (tested AI answers, a different AI grades), a placeholder for the models we have tested, and feedback channels (GitHub issues, pull requests, Teams).
+- GitHub issue forms (Hungarian): wrong skill answer, mistake in a test set.
+- Maintainer notes on how the skills can be installed and distributed
+  (`.claude/skills/skill-distribution`).
+- `opre-fogalmak` skill: glossary of the course's definitions (notes v0.6, chapters 1–6, and the lecture slides), marking where the course's usage differs from textbooks or industry, with its self-check tests (45 cases) in `tesztek/`.
+- README (both languages): "Mi található itt?" / "What's here?" lists the skills.
+- README (both languages): first entry in the tested-models table, `opre-fogalmak` with Claude Sonnet 5.5 (45/45, graded by Claude Opus 5.5).
+- `opre-zh-teszt` skill: practice tests for the first part of the ZH (13 fixed sheets of 15 true/false statements, 12 extra statements for practice by chapter), scored by the ZH rules, with no explanations. Statements come from about half of the Moodle question bank (export 2026-12-04), plus negated and reworded variants, all reviewed by the instructor. Self-check tests (33 cases) in `tesztek/`. Listed in both READMEs and in the issue forms.
+- `TESTING.md` (maintainer notes): test file format, the categories of each skill's test set, how we run and record a self-check, and a run log.
+- README (both languages): tested-models entry for `opre-zh-teszt` with Claude Sonnet 5.5 (33/33, graded by Claude Opus 5.5).
+- README (both languages): tested-models entry for `opre-kurzusinfo` with Claude Sonnet 5.5 (98/98, graded by Claude Opus 5.5).
+
+### Changed
+
+- `opre-kurzusinfo`: the lab-combination rule now says to state a level order unambiguously ("előbb L1, aztán L2"), after a self-check answer wrote "L1 előtt L2" (which means L2 comes first).
+- `opre-kurzusinfo`: two new rules. An answer to a question with a false premise starts with "Nem" (no "majdnem" or "lényegében"). When only the total ZH score is known, the answer asks about the first part and the plus points and says that plus points can raise the grade.
+
+### Fixed
+
+- `opre-kurzusinfo` answer key: S12 accepts "elégséges" made conditional on passing the first part (consistent with S17); H04's required element matches its expected answer; S13 now fails a backwards description of the level order. C03 requires a clear "Nem" at the start and fails half-confirmations; S17 requires saying that plus points can raise the grade; H04's expected answer says "félévenként", as the skill does.

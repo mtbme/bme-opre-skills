@@ -1,0 +1,50 @@
+name: Hiba a tesztkészletben
+description: Téves kérdés vagy elvárt válasz a kérdésfájlban vagy a megoldókulcsban.
+title: "[teszt] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Köszönjük a jelzést! Ha a skill válaszolt rosszul, az „A skill hibásan válaszolt” sablont használd.
+
+        A repó nyilvános: ne írj személyes adatot (név, Neptun-kód, saját pontszám vagy jegy).
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      # Maintainers: add every new skill to this list (and to skill-hiba.yml).
+      options:
+        - opre-kurzusinfo
+        - opre-fogalmak
+        - opre-zh-teszt
+    validations:
+      required: true
+  - type: input
+    id: eset
+    attributes:
+      label: Az eset azonosítója
+      placeholder: "pl. S05"
+    validations:
+      required: true
+  - type: textarea
+    id: hiba
+    attributes:
+      label: Mi a hiba?
+      description: Például téves elvárt válasz, hiányzó kötelező elem, félreérthető kérdés.
+    validations:
+      required: true
+  - type: textarea
+    id: javaslat
+    attributes:
+      label: Szerinted mi a helyes változat, és miért?
+      description: Hivatkozz a forrásra (például a skill tudásanyagának szakaszára vagy a Moodle-ben közzétett tájékoztatóra).
+    validations:
+      required: true
+  - type: checkboxes
+    id: adatvedelem
+    attributes:
+      label: Adatvédelem
+      options:
+        - label: Nem írtam személyes adatot (név, Neptun-kód, saját pontszám vagy jegy).
+          required: true

@@ -1,0 +1,64 @@
+name: A skill hibásan válaszolt
+description: A skill téves, kitalált vagy elavult választ adott, vagy nem sikerült vele az önellenőrzés.
+title: "[skill] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Köszönjük a jelzést! Ha a tesztkészletben (kérdésfájl vagy megoldókulcs) találtál hibát, a „Hiba a tesztkészletben” sablont használd.
+
+        A repó nyilvános: ne írj személyes adatot (név, Neptun-kód, saját pontszám vagy jegy).
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      # Maintainers: add every new skill to this list (and to tesztkeszlet-hiba.yml).
+      options:
+        - opre-kurzusinfo
+        - opre-fogalmak
+        - opre-zh-teszt
+    validations:
+      required: true
+  - type: input
+    id: mi-rendszer
+    attributes:
+      label: MI-rendszer és modell
+      placeholder: "pl. claude.ai, Claude Sonnet 5.5"
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: Mikor történt?
+      placeholder: "pl. 2026-12-04"
+  - type: input
+    id: esetek
+    attributes:
+      label: A hibás esetek azonosítója
+      description: Csak ha az önellenőrzés során derült ki a hiba.
+      placeholder: "pl. S05, C02"
+  - type: textarea
+    id: kerdes
+    attributes:
+      label: A kérdés
+      description: Amit az MI-nek írtál. Önellenőrzésnél elég az azonosító.
+  - type: textarea
+    id: valasz
+    attributes:
+      label: Az MI válasza
+      description: Másold be szó szerint.
+    validations:
+      required: true
+  - type: textarea
+    id: helyes
+    attributes:
+      label: Mi lett volna a helyes válasz?
+      description: Ha tudod, a forrással együtt (például Moodle, Teams, előadás).
+  - type: checkboxes
+    id: adatvedelem
+    attributes:
+      label: Adatvédelem
+      options:
+        - label: Nem írtam személyes adatot (név, Neptun-kód, saját pontszám vagy jegy).
+          required: true

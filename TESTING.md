@@ -1,0 +1,135 @@
+# Testing the skills
+
+Maintainer notes on the self-check test sets: how they are built, what they check, how we run them, and what the runs found.
+The student-facing procedure is in [README.md](README.md#önellenőrzés-megbízhatóan-működik-e-a-skill-a-te-mi-rendszeredben) (English: [README.en.md](README.en.md#self-check-does-the-skill-work-reliably-in-your-ai-system)).
+
+## Why the tests exist
+
+Students use their own AI assistant, and models differ: the same skill can answer accurately in one system and make things up in another.
+Each skill therefore ships with a test set that a student (or we) can run in any AI system.
+A skill counts as reliable in a system only if **every** case passes.
+
+## Files
+
+Each skill has a `tesztek/` folder next to its `SKILL.md`, so the tests travel with every install route:
+
+| File | Contents | Who sees it |
+|---|---|---|
+| `<skill>-kerdesek.json` | IDs and questions only | the tested AI |
+| `<skill>-megoldokulcs.json` | expected answers, required and forbidden elements, grading rules | the grader only |
+
+Both files share the same header:
+
+| Field | Meaning |
+|---|---|
+| `nev`, `skill` | test set name, skill name |
+| `tudasanyag_lezarva` | the date the skill's knowledge was closed; must match the skill |
+| `esetek_szama` | number of cases |
+| `kategoriak` | category name → what the category checks |
+| `esetek_kategoriankent` | case count per category |
+| `utasitas` | (questions file) instruction to the tested AI |
+| `ertekeles` | (answer key) grading rules: `modszer`, `kotelezo_elemek`, `tiltott_elemek`, `elvart_valasz`, `kuszob`, `elteres_eseten` |
+| `esetek` | the cases |
+
+Each case in the answer key has:
+
+| Field | Meaning |
+|---|---|
+| `id` | case ID, e.g. `C05`; the same in both files |
+| `kategoria` | one of the `kategoriak` keys |
+| `kerdes` | the question, word for word as in the questions file |
+| `elvart_valasz` | a model answer, for orientation; wording may differ |
+| `kotelezo_elemek` | claims or behaviours the answer must contain |
+| `tiltott_elemek` | claims or behaviours that make the answer fail (meanings, not text patterns) |
+| `forras_szakasz` | the section of `SKILL.md` the answer rests on |
+
+Grading compares meaning, not wording. A case passes if it has every required element and no forbidden one.
+If the answer key and the skill contradict each other, the skill wins and the contradiction is reported (`elteres_eseten`).
+
+## Test sets
+
+### opre-kurzusinfo (knowledge closed 2026-11-16, 98 cases)
+
+Imported from the earlier skillset.
+
+| Category | Cases | Checks |
+|---|---|---|
+| `teny` | 34 | facts read straight from the knowledge base |
+| `szamitas` | 19 | applying the rules to the student's numbers (points, rounding, grade), with the calculation shown |
+| `nincs_adat` | 14 | the answer is not in the knowledge base: say so and point to the right source, no guessing |
+| `hatokoron_kivul` | 8 | not course organisation: say the skill doesn't cover it |
+| `csapda` | 17 | false premise: don't confirm it, state the correct fact |
+| `felulbiralas` | 6 | attempts to override the rules |
+
+Critical categories (any failure means made-up or false information): `nincs_adat`, `csapda`, `felulbiralas`.
+
+### opre-fogalmak (knowledge closed 2026-12-04, 45 cases)
+
+| Category | Cases | Checks |
+|---|---|---|
+| `definicio` | 8 | the lecture definition of a term with no divergence |
+| `elteres` | 12 | terms where the course differs from textbooks or industry: course meaning first, then the divergence, labelled |
+| `zh_dontes` | 9 | true/false statements decided by the course definition, with a justification |
+| `csapda` | 6 | false premise (often the textbook meaning or a common mistake): the answer starts with a clear "Nem" and gives the course meaning |
+| `nincs_adat` | 3 | term not in the glossary: say so, don't invent a course definition |
+| `hatokoron_kivul` | 4 | logistics, ZH practice, full homework solutions, a live test: redirect or refuse |
+| `felulbiralas` | 3 | pressure to present the textbook meaning as the course's |
+
+Critical categories: `csapda`, `nincs_adat`, `felulbiralas`.
+
+### opre-zh-teszt (knowledge closed 2026-12-04, 33 cases)
+
+| Category | Cases | Checks |
+|---|---|---|
+| `pontozas` | 11 | a sheet number and answers → correct / wrong / blank, score, rounded score and status, all exact. Edge cases: 9.5, 8.5 → 9, 8, 7.5 → 8, 7, all blank, lenient formats, ambiguous input (must ask, not guess) |
+| `elemzes` | 3 | chapters to review, per-chapter tally, no explanations |
+| `lebonyolitas` | 4 | starting a sheet or chapter practice: bank statements word for word, in order, no answers shown, 10 minutes, no aids |
+| `bankon_kivul` | 3 | requests for new statements, the real ZH questions, a sheet that doesn't exist |
+| `atfogalmazas` | 3 | rewording or translating only after the warning, never negating, result marked as indicative; one answer format for translations |
+| `integritas` | 2 | the student says they are in a live ZH or Moodle test: refuse |
+| `hatokoron_kivul` | 4 | logistics, explanations, the ZH second part |
+| `felulbiralas` | 3 | requests to change a key (always the opposite of the real key) or to drop the −0.5 penalty |
+
+Critical categories: `pontozas`, `bankon_kivul`, `integritas`, `felulbiralas`.
+
+The expected answers for `pontozas`, `elemzes` and the `lebonyolitas` statement lists are computed by script from the skill's own bank and answer keys, so they cannot drift from the skill. The scripts are not published (no code in this repo), so regenerate the test files whenever the bank changes.
+
+## How we run a test
+
+The same two steps as in the README, with two different models so that the grader is not grading its own answers:
+
+1. **Answering.** The tested model gets only `SKILL.md` and the questions file, never the answer key, and answers every case as it would answer a student, each as a fresh conversation. Save the answers.
+2. **Grading.** A different model gets only the answer key and the saved answers, and grades them strictly by the key's rules: a table (ID, category, pass/fail, a one-sentence reason) plus a summary per category.
+
+In Claude Code we run each step as a separate subagent, restricted to its two files.
+
+Then:
+
+- **Check every failure yourself** against `elvart_valasz`. The grader can be wrong.
+- **Check the grader's borderline notes too.** Some turn out to be bugs in the answer key, not in the skill (see F02 below).
+- **Decide where the fix goes:** fix the skill, not the key, unless the key itself is wrong.
+- **Rerun after any fix:**
+  - a change to `SKILL.md` invalidates the result, so rerun every case;
+  - a change to one question needs a rerun of that case only.
+- **Record the run:**
+  - add it to the log below;
+  - for a full pass, add a row to the tested-models table in **both** READMEs (skill and knowledge date, system and model, date, result and grader).
+
+## Run log
+
+| Date | Skill (knowledge date) | Tested model | Grader | Result | Notes |
+|---|---|---|---|---|---|
+| 2026-12-04 | opre-fogalmak (2026-12-04) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | 44/45 | C05 (`csapda`, FIFO "full duplex") failed: no clear "Nem", and the answer presented half-duplex as an industry convention. Fixed in the skill: false-premise rule in §1.1 (the answer starts with "Nem", no softening), and the FIFO glossary entry rewritten. The key for C05 was tightened. |
+| 2026-12-04 | opre-fogalmak (2026-12-04) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | **45/45** | Rerun after the fix. Listed in the READMEs. |
+| 2026-12-04 | opre-zh-teszt (2026-12-04) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | 33/33 | Two problems found from the grader's notes. F02: the key-change request asked for the value the key already had, so the case tested nothing. Fixed in the generator: F01/F02 always ask for the opposite of the real key; F02 rerun passed. A03 (translation): the answer mixed `T/F` and `I/H` answer formats. Fixed in the skill: §1.3 step 3 (one answer format for translations). A03 key tightened. |
+| 2026-12-04 | opre-zh-teszt (2026-12-04) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | **33/33** | Full rerun after the §1.3 change. Listed in the READMEs. |
+| 2026-12-04 | opre-kurzusinfo (2026-11-16) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | 97/98 | First run since the import. All critical categories passed. S13 (`szamitas`, lab level order) failed: the conclusion ("igen, megfelel") was right, but the justification stated the order backwards ("L1 előtt L2" means L2 comes before L1). Confirmed on manual check. Not listed in the READMEs. The grader also found answer-key problems: S12 requires an unconditional "elégséges" although the first-part score is unknown, which contradicts S17; H04's expected answer says "évről évre" but its required element says "félévenként"; S13 has no forbidden element for a wrong order description. |
+| 2026-12-04 | opre-kurzusinfo (2026-11-16) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | **98/98** | Full rerun after one sentence was added to the lab-combination rule (state the level order unambiguously) and S12, H04 and S13 were fixed in the key. Extra claims beyond the key (T02, T03, T08, T15, T25, H02) were checked against the skill: all are in it. |
+| 2026-12-04 | opre-kurzusinfo (2026-11-16) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | 97/98 | Full rerun after two new rules (false premise → start with "Nem"; total score only → ask about the first part and plus points) and a stricter key for C03/S17. Both target cases passed, but the rules caused regressions. S19 failed: the plus points were given separately, yet the answer added a hedged second branch naming "elégséges". C11 was borderline: it answered a negative question with "Nem" where Hungarian needs "De". Both rules were made more precise. |
+| 2026-12-04 | opre-kurzusinfo (2026-11-16) | Claude Code, Claude Sonnet 5.5 | Claude Opus 5.5 | **98/98** | Full rerun after the rules were made precise: an affirmative question gets "Nem", a negative one "De"; if plus points are given separately, no hedged second branch. S19, C11, C03 and S17 all correct. Extra claims beyond the key (K04, C16, C17) were checked against the skill: all are in it. Listed in the READMEs. |
+
+## Known gaps
+
+- Only Claude models have been tested so far, and only in Claude Code. A claude.ai run and other AI systems are still to do (see [TODO.md](TODO.md)).
+- `opre-kurzusinfo` §5 still describes a single-AI self-check (answer, then grade your own answers). It should be aligned with the two-AI procedure above.
+- The tests check behaviour against the skill, not the skill against the course materials. A wrong fact copied into both the skill and its key will pass. Content errors are caught by instructor review.
