@@ -6,6 +6,8 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-04
+
 ### Added
 
 - Repository skeleton: README, CHANGELOG, TODO, .gitignore.
@@ -33,3 +35,6 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Fixed
 
 - `opre-kurzusinfo` answer key: S12 accepts "elégséges" made conditional on passing the first part (consistent with S17); H04's required element matches its expected answer; S13 now fails a backwards description of the level order. C03 requires a clear "Nem" at the start and fails half-confirmations; S17 requires saying that plus points can raise the grade; H04's expected answer says "félévenként", as the skill does.
+
+[Unreleased]: https://github.com/mtbme/bme-opre-skills/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/mtbme/bme-opre-skills/releases/tag/v0.1.0
