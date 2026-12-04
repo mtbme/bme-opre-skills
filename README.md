@@ -32,7 +32,7 @@ Feltöltés után futtasd le az önellenőrzést (lásd lent), hogy lásd, megb�
 
 ## Önellenőrzés: megbízhatóan működik-e a skill a te MI-rendszeredben?
 
-Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pontos válaszokat ad, egy másikban kitalálhat adatokat. Ezért minden skillhez tesztkészlet tartozik. Mielőtt a skill válaszai alapján döntesz, futtasd le a skillhez mellékelt tesztet abban az MI-rendszerben, amelyet használni fogsz. Ismételd meg, ha a skill új változata jelenik meg, vagy ha másik modellre váltasz. Ha a te MI-rendszered és modelled szerepel az [általunk tesztelt modellek](#általunk-tesztelt-modellek) között, a tesztet nem kell lefuttatnod.
+Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pontos válaszokat ad, egy másikban kitalálhat adatokat. Ezért minden skillhez tesztkészlet tartozik. Mielőtt a skill válaszai alapján döntesz, futtasd le a skillhez mellékelt tesztet abban az MI-rendszerben, amelyet használni fogsz. Ismételd meg, ha a skill új változata jelenik meg, vagy ha másik modellre váltasz. Ha a te MI-rendszered és modelled szerepel az [általunk tesztelt modellek](#általunk-tesztelt-modellek) között, és ott minden eset megfelelt, a tesztet nem kell lefuttatnod.
 
 ### Általunk tesztelt modellek
 
@@ -41,8 +41,11 @@ Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pont
 | opre-fogalmak (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (45/45; értékelő: Claude Opus 5.5) |
 | opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (33/33; értékelő: Claude Opus 5.5) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (98/98; értékelő: Claude Opus 5.5) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (22/33; a pontozásnál hiányzott a tételes táblázat, és a 8,5 pontos határesetben hibás pontszámot adott; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
+| opre-kurzusinfo (tudásanyag: 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (92/98; kötelező részletek hiányoztak, kitalált adat nem volt; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
+| opre-fogalmak (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (42/45; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 
-Egy eredmény a skillnek arra a változatára érvényes, amelyet teszteltünk. Ha azóta új változat jelent meg, vagy más modellt használsz, futtasd le magad a tesztet.
+Egy eredmény a skillnek arra a változatára érvényes, amelyet teszteltünk. Ha azóta új változat jelent meg, vagy más modellt használsz, futtasd le magad a tesztet. Ha egy rendszer „nem felelt meg” eredményt kapott, abban a rendszerben ne a skill válaszai alapján dönts; különösen az opre-zh-teszt pontozására ne hagyatkozz ChatGPT-ben. (A ChatGPT-tesztben a skillt a GitHubról olvasta be, nem csatolt fájlként.)
 
 ### A teszt menete
 

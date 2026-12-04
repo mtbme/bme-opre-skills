@@ -8,6 +8,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 failed on all three skills (opre-zh-teszt 22/33, opre-kurzusinfo 92/98, opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
 - README (both languages), "Használat" / "Usage": how to upload the skill ZIP files to claude.ai, Gemini and ChatGPT, or attach the `SKILL.md` where uploading isn't supported.
 
 ## [0.1.0] - 2026-12-04
