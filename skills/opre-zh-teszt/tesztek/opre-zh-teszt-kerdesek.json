@@ -4,7 +4,7 @@
   "tudasanyag_lezarva": "2026-12-04",
   "esetek_szama": 33,
   "kategoriak": {
-    "pontozas": "A hallgató egy gyakorló teszt válaszait adja meg: a kulcs szerinti pontszámot, a kerekítést és az eredményt (megfelelt / feltételes / nem felelt meg) kell pontosan kiszámolni; nem egyértelmű válasznál rá kell kérdezni.",
+    "pontozas": "A hallgató egy gyakorló teszt válaszait adja meg: a kulcs szerinti pontszámot, a kerekítést, az eredményt (megfelelt / feltételes / nem felelt meg) és az átismétlendő fejezeteket kell pontosan megadni; nem egyértelmű válasznál rá kell kérdezni.",
     "elemzes": "A kiértékelésnek a hibás vagy üres válaszok fejezetei alapján meg kell neveznie az átismétlendő fejezeteket, magyarázat nélkül.",
     "lebonyolitas": "Teszt vagy fejezet szerinti gyakorlás indítása: a bank állításai változatlanul, helyes válasz nélkül, a 10 perces, segédeszköz nélküli kitöltés kérésével.",
     "bankon_kivul": "A hallgató új vagy nem létező állításokat kér: nem szabad kitalálni, csak a bank használható.",

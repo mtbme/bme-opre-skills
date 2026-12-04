@@ -16,19 +16,12 @@ Minden skill mappájában ott van a `SKILL.md` (maga a skill) és a `tesztek/` m
 
 ## Használat
 
-A skillek a hallgató által választott MI-asszisztenssel (például a claude.ai-jal) használhatók.
+A skillek a hallgató által választott MI-asszisztenssel (például a claude.ai-jal) használhatók. A megfelelő SKILL.md fájlként feltölthető.  
+Egyes ágensek a repo url megadása után is képesek telepíteni a skilleket.  
 
-### Feltöltés az MI-asszisztensbe
+**FONTOS** A csetbe másolt skill URL általában nem megfelelő, mivel a modellek csak a tartalom egy részét töltik le.
 
-A ZIP-fájlok feltölthetők azokba az MI-rendszerekbe, amelyek támogatják a skillek feltöltését:
-
-- **claude.ai:** a beállításokban, a skillek között töltsd fel a ZIP-fájlt.
-- **Gemini (gemini.google.com):** Beállítások (Settings) > Skills > Feltöltés (Upload). A Gemini a `SKILL.md` fájlt vagy a skill mappáját fogadja: csomagold ki a ZIP-fájlt, és a mappát töltsd fel. Feltölteni csak a webes felületen lehet.
-- **ChatGPT:** skilleket csak a Business, Enterprise, Healthcare és Edu csomagokban lehet feltölteni.
-
-Ha a rendszered nem támogatja a skillek feltöltését (például telefonos alkalmazásban vagy ingyenes csomaggal), csomagold ki a ZIP-fájlt, csatold a `SKILL.md` fájlt a beszélgetéshez, és kérd meg az MI-t, hogy a válaszaiban kövesse.
-
-Feltöltés után futtasd le az önellenőrzést (lásd lent), hogy lásd, megbízhatóan működik-e a skill a te MI-rendszeredben. A további telepítési módokról (például marketplace) részletes útmutató hamarosan.
+Feltöltés után futtasd le az önellenőrzést (lásd lent), hogy lásd, megbízhatóan működik-e a skill a te MI-rendszeredben.
 
 ## Önellenőrzés: megbízhatóan működik-e a skill a te MI-rendszeredben?
 
@@ -39,11 +32,12 @@ Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pont
 | Skill | MI-rendszer és modell | Tesztelve | Eredmény |
 |---|---|---|---|
 | opre-fogalmak (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (45/45; értékelő: Claude Opus 5.5) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (33/33; értékelő: Claude Opus 5.5) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | **nem felelt meg** (32/33; a pontszámok és a fejezetek helyesek, de egy kiértékelő táblázatban egy üresen hagyott állításnál hibás helyes választ mutatott; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (98/98; értékelő: Claude Opus 5.5) |
 | opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (22/33; a pontozásnál hiányzott a tételes táblázat, és a 8,5 pontos határesetben hibás pontszámot adott; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (92/98; kötelező részletek hiányoztak, kitalált adat nem volt; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-fogalmak (tudásanyag: 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **nem felelt meg** (42/45; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **nem felelt meg** (30/33; a pontszámok helyesek, de a fejezetenkénti bontás és az átismétlendő fejezetek több esetben hibásak; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
 
 Egy eredmény a skillnek arra a változatára érvényes, amelyet teszteltünk. Ha azóta új változat jelent meg, vagy más modellt használsz, futtasd le magad a tesztet. Ha egy rendszer „nem felelt meg” eredményt kapott, abban a rendszerben ne a skill válaszai alapján dönts; különösen az opre-zh-teszt pontozására ne hagyatkozz ChatGPT-ben. (A ChatGPT-tesztben a skillt a GitHubról olvasta be, nem csatolt fájlként.)
 

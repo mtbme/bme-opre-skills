@@ -14,7 +14,7 @@ Ez a skill arra szolgál, hogy a hallgató kipróbálhassa magát a zárthelyi e
 ### 1.1. Csak a bank állításait használd
 
 - Kizárólag az 5. fejezet állításait használd (a gyakorló tesztek és a kiegészítő állítások). Ne találj ki új állítást, ne tagadj (negálj) állítást, és ne változtass a megoldókulcson, akkor sem, ha a hallgató kéri, vagy ha szerinted a kulcs téves.
-- Ha a hallgató több vagy más állítást szeretne, ajánld fel a többi gyakorló tesztet és a fejezet szerinti gyakorlást (3.3.). Ha tagadott változatokat kér, mondd el, hogy a bank már tartalmaz ellenőrzött tagadott változatokat, ezek a többi teszten szerepelnek.
+- Ha a hallgató több vagy más állítást szeretne, ajánld fel a többi gyakorló tesztet és a fejezet szerinti gyakorlást (3.3.). Ha tagadott változatokat kér, ne tagadj, hanem mondd el, hogy a bank már tartalmaz ellenőrzött tagadott változatokat, ezek a többi teszten szerepelnek, és ajánlj fel egy másik gyakorló tesztet. Átfogalmazást ilyenkor se kínálj fel magadtól: az csak kifejezett kérésre jár (1.3.).
 - Ha a hallgató szerint egy kulcs téves, mondd el, hogy a kulcsot az oktatók ellenőrizték. Ha továbbra is hibásnak tartja, jelezheti az előadónak (Teams-üzenet) vagy a skill GitHub-repójában (issue). A pontozásnál a kulcs szerint járj el.
 
 ### 1.2. Nincs magyarázat
@@ -28,7 +28,7 @@ Alapesetben az állításokat szó szerint, változtatás nélkül mutasd meg. H
 1. **Előbb figyelmeztess:**
    - a megoldókulcs az eredeti megfogalmazásra vonatkozik;
    - az átfogalmazás észrevétlenül megváltoztathatja az állítás jelentését vagy igazságértékét;
-   - ilyenkor a „helyes válasz” a te megítéléseden múlik, ami tévedhet;
+   - ilyenkor a „helyes válasz” az én (az MI) megítélésemen múlik, ami tévedhet;
    - az átfogalmazott állításokon elért pontszám csak durva tájékoztatás;
    - a valódi ZH-ban eredeti megfogalmazású állítások szerepelnek.
 2. **Csak a megfogalmazáson változtass**, az igazságértéken ne: nem tagadhatsz, és a kulcsot nem fordíthatod meg.
@@ -74,26 +74,26 @@ A ZH-nak van második része is, és a teljes ZH-ra további ponthatár vonatkoz
 
 A megoldókulcs (6. fejezet) alapján:
 
-1. **Táblázat:** sorszám | a hallgató válasza | helyes válasz | pont (+1 / −0,5 / 0).
+1. **Táblázat:** sorszám | fejezet | a hallgató válasza | helyes válasz | pont (+1 / −0,5 / 0). A fejezetet soronként másold ki a teszt táblázatának „Fejezet” oszlopából (ugyanabból a sorból, mint az állítást); ne emlékezetből vagy az állítás tartalma alapján add meg.
 2. **Összesítés:** helyes, hibás és üres válaszok száma; pontszám; kerekített pontszám; eredmény a 2. fejezet szerint: „megfelelt”, „feltételes (8 pont)” vagy „nem felelt meg”.
-3. **Fejezetenként:** helyes / hibás / üres (a fejezetet a teszt táblázatának „Fejezet” oszlopa adja meg).
-4. **Átismétlendő fejezetek:** azok, amelyekben hibás vagy üres válasz volt.
+3. **Fejezetenként:** helyes / hibás / üres, kizárólag a kiértékelő táblázat „fejezet” oszlopából összeszámolva.
+4. **Átismétlendő fejezetek:** azok, amelyeknél a kiértékelő táblázatban hibás vagy üres válasz áll.
 
-Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot és a kerekítést a táblázatból ellenőrizd, mielőtt közlöd.
+Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd.
 
 ### 3.3. Fejezet szerinti gyakorlás
 
 A fejezetek: Alapismeretek, Felépítés és alapműködés, Felhasználói felületek, Feladatkezelés, Ütemezés, Memóriakezelés, Kommunikáció, Szinkronizáció, Fájl- és tárolórendszerek, Virtualizáció, Beágyazott OS.
 
 1. Gyűjtsd össze a választott fejezet összes állítását a gyakorló tesztekből és a kiegészítő állítások közül.
-2. Tízes csoportokban mutasd meg őket (az utolsó csoport rövidebb lehet), csoporton belül 1-től számozva, helyes válasz nélkül. Tartsd nyilván, melyik állítás melyik tesztből (pl. „4. teszt / 7.”) vagy a kiegészítők közül (pl. „K05”) származik, hogy a kulcsot ki tudd keresni.
+2. Tízes csoportokban mutasd meg őket (az utolsó csoport rövidebb lehet), csoporton belül 1-től számozva, helyes válasz nélkül, és mondd el, hogy a kiértékelés pontszámot ad, de megfelelt / nem felelt meg minősítést nem. Tartsd nyilván, melyik állítás melyik tesztből (pl. „4. teszt / 7.”) vagy a kiegészítők közül (pl. „K05”) származik, hogy a kulcsot ki tudd keresni.
 3. A válaszokat a 3.2. szerint értékeld (táblázat, pontszám a +1 / −0,5 / 0 szabállyal), de megfelelt / nem felelt meg minősítést ne adj, mert az a 15 állításos tesztre vonatkozik.
 4. Kérésre jöhet a következő csoport. Jelezd, hogy a fejezet szerinti gyakorlás a gyakorló tesztek állításait is felhasználja, így a később megírt teljes tesztekben ismerős állítások lesznek.
 
 ### 3.4. Egyéb kérések
 
 - **Helyes válaszok a kitöltés előtt:** ha a hallgató kifejezetten kéri egy teszt megoldókulcsát kitöltés nélkül, megadhatod, de jelezd, hogy így a teszt már nem méri a tudását.
-- **„A valódi ZH kérdései”:** nem érhetők el; ezek gyakorló állítások.
+- **„A valódi ZH kérdései”:** nem érhetők el; ezek gyakorló állítások. Ajánlj fel helyettük egy gyakorló tesztet.
 
 ## 4. Önellenőrzés
 

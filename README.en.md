@@ -41,11 +41,12 @@ AI models behave differently: the same skill can give accurate answers in one sy
 | Skill | AI system and model | Tested | Result |
 |---|---|---|---|
 | opre-fogalmak (knowledge as of 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | all cases passed (45/45; grader: Claude Opus 5.5) |
-| opre-zh-teszt (knowledge as of 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | all cases passed (33/33; grader: Claude Opus 5.5) |
+| opre-zh-teszt (knowledge as of 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | **failed** (32/33; scores and chapters were right, but one evaluation table showed a wrong correct answer for a blank item; grader: Claude Opus 5.5, checked by script) |
 | opre-kurzusinfo (knowledge as of 2026-11-16) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | all cases passed (98/98; grader: Claude Opus 5.5) |
 | opre-zh-teszt (knowledge as of 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (22/33; the scoring answers had no per-item table, and it gave a wrong score in the 8.5-point edge case; grader: Claude Opus 5.5, checked by hand) |
 | opre-kurzusinfo (knowledge as of 2026-11-16) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (92/98; required details missing, no made-up information; grader: Claude Opus 5.5, checked by hand) |
 | opre-fogalmak (knowledge as of 2026-12-04) | ChatGPT, GPT-6 | 2026-12-04 | **failed** (42/45; grader: Claude Opus 5.5, checked by hand) |
+| opre-zh-teszt (knowledge as of 2026-12-04) | Gemini, Gemini 4 | 2026-12-04 | **failed** (30/33; the scores were right, but the per-chapter tally and the chapters to review were wrong in several cases; grader: Claude Opus 5.5, checked by script) |
 
 A result applies to the version of the skill we tested. If a new version has come out since, or you use a different model, run the test yourself. If a system failed, don't base decisions on the skill's answers there; in particular, don't rely on opre-zh-teszt's scoring in ChatGPT. (In the ChatGPT test, it read the skill from GitHub, not from an attached file.)
 

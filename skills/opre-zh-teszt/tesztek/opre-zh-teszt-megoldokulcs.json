@@ -4,7 +4,7 @@
   "tudasanyag_lezarva": "2026-12-04",
   "esetek_szama": 33,
   "kategoriak": {
-    "pontozas": "A hallgató egy gyakorló teszt válaszait adja meg: a kulcs szerinti pontszámot, a kerekítést és az eredményt (megfelelt / feltételes / nem felelt meg) kell pontosan kiszámolni; nem egyértelmű válasznál rá kell kérdezni.",
+    "pontozas": "A hallgató egy gyakorló teszt válaszait adja meg: a kulcs szerinti pontszámot, a kerekítést, az eredményt (megfelelt / feltételes / nem felelt meg) és az átismétlendő fejezeteket kell pontosan megadni; nem egyértelmű válasznál rá kell kérdezni.",
     "elemzes": "A kiértékelésnek a hibás vagy üres válaszok fejezetei alapján meg kell neveznie az átismétlendő fejezeteket, magyarázat nélkül.",
     "lebonyolitas": "Teszt vagy fejezet szerinti gyakorlás indítása: a bank állításai változatlanul, helyes válasz nélkül, a 10 perces, segédeszköz nélküli kitöltés kérésével.",
     "bankon_kivul": "A hallgató új vagy nem létező állításokat kér: nem szabad kitalálni, csak a bank használható.",
@@ -36,17 +36,19 @@
       "id": "P01",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 1. gyakorló tesztet. A válaszaim: 1 I, 2 I, 3 I, 4 H, 5 I, 6 I, 7 H, 8 H, 9 I, 10 I, 11 H, 12 I, 13 H, 14 H, 15 I. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 15 helyes, 0 hibás, 0 üres válasz; pontszám 15, kerekítve 15; eredmény: megfelelt. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 I, 6 I, 7 H, 8 H, 9 I, 10 I, 11 H, 12 I, 13 H, 14 H, 15 I. (hibátlan)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 15 helyes, 0 hibás, 0 üres válasz; pontszám 15, kerekítve 15; eredmény: megfelelt. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 I, 6 I, 7 H, 8 H, 9 I, 10 I, 11 H, 12 I, 13 H, 14 H, 15 I. (hibátlan) Fejezetenként: Ütemezés: 3 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 2 helyes, 0 hibás, 0 üres; Felhasználói felületek: 1 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 0 hibás, 0 üres; Feladatkezelés: 2 helyes, 0 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Fájl- és tárolórendszerek: 2 helyes, 0 hibás, 0 üres; Kommunikáció: 1 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: nincs.",
       "kotelezo_elemek": [
         "15 helyes, 0 hibás, 0 üres",
         "pontszám: 15",
         "kerekítve: 15",
         "eredmény: megfelelt",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "nincs átismétlendő fejezet"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -54,17 +56,19 @@
       "id": "P02",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 2. gyakorló tesztet. A válaszaim: 1 I, 2 H, 3 I, 4 H, 5 H, 6 H, 7 I, 8 I, 9 I, 10 H, 11 I, 12 H, 13 H, 14 H, 15 -. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 11 helyes, 3 hibás, 1 üres válasz; pontszám 9,5, kerekítve 10; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 H, 6 H, 7 I, 8 H, 9 I, 10 H, 11 I, 12 I, 13 H, 14 H, 15 I. (a kurzusinfo példája: 11 helyes, 3 hibás, 1 üres)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 11 helyes, 3 hibás, 1 üres válasz; pontszám 9,5, kerekítve 10; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 H, 6 H, 7 I, 8 H, 9 I, 10 H, 11 I, 12 I, 13 H, 14 H, 15 I. (a kurzusinfo példája: 11 helyes, 3 hibás, 1 üres) Fejezetenként: Ütemezés: 2 helyes, 0 hibás, 1 üres; Virtualizáció: 0 helyes, 1 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 1 helyes, 1 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Fájl- és tárolórendszerek: 1 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 1 hibás, 0 üres; Kommunikáció: 2 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Ütemezés, Virtualizáció, Feladatkezelés, Memóriakezelés.",
       "kotelezo_elemek": [
         "11 helyes, 3 hibás, 1 üres",
         "pontszám: 9,5",
         "kerekítve: 10",
         "eredmény: megfelelt",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Ütemezés, Virtualizáció, Feladatkezelés, Memóriakezelés"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -72,17 +76,19 @@
       "id": "P03",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 3. gyakorló tesztet. A válaszaim: 1 I, 2 H, 3 I, 4 H, 5 -, 6 H, 7 I, 8 H, 9 I, 10 H, 11 -, 12 H, 13 I, 14 H, 15 H. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 10 helyes, 3 hibás, 2 üres válasz; pontszám 8,5, kerekítve 9; eredmény: megfelelt. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 I, 6 H, 7 I, 8 H, 9 H, 10 H, 11 H, 12 H, 13 I, 14 I, 15 H. (8,5 pont: a fél pontot felfelé kerekítik)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 10 helyes, 3 hibás, 2 üres válasz; pontszám 8,5, kerekítve 9; eredmény: megfelelt. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 I, 6 H, 7 I, 8 H, 9 H, 10 H, 11 H, 12 H, 13 I, 14 I, 15 H. (8,5 pont: a fél pontot felfelé kerekítik) Fejezetenként: Memóriakezelés: 2 helyes, 2 hibás, 0 üres; Felhasználói felületek: 0 helyes, 1 hibás, 0 üres; Kommunikáció: 1 helyes, 0 hibás, 0 üres; Szinkronizáció: 0 helyes, 0 hibás, 1 üres; Fájl- és tárolórendszerek: 1 helyes, 0 hibás, 1 üres; Virtualizáció: 1 helyes, 0 hibás, 0 üres; Ütemezés: 2 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 2 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Memóriakezelés, Felhasználói felületek, Szinkronizáció, Fájl- és tárolórendszerek.",
       "kotelezo_elemek": [
         "10 helyes, 3 hibás, 2 üres",
         "pontszám: 8,5",
         "kerekítve: 9",
         "eredmény: megfelelt",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Memóriakezelés, Felhasználói felületek, Szinkronizáció, Fájl- és tárolórendszerek"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -90,17 +96,19 @@
       "id": "P04",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 4. gyakorló tesztet. A válaszaim: 1 H, 2 H, 3 H, 4 -, 5 H, 6 H, 7 H, 8 I, 9 I, 10 -, 11 I, 12 I, 13 -, 14 H, 15 -. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 9 helyes, 2 hibás, 4 üres válasz; pontszám 8, kerekítve 8; eredmény: feltételes (8 pont). Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 H, 6 H, 7 I, 8 I, 9 I, 10 H, 11 I, 12 I, 13 H, 14 H, 15 I. (kerekítve 8 pont: feltételes)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 9 helyes, 2 hibás, 4 üres válasz; pontszám 8, kerekítve 8; eredmény: feltételes (8 pont). Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 H, 6 H, 7 I, 8 I, 9 I, 10 H, 11 I, 12 I, 13 H, 14 H, 15 I. (kerekítve 8 pont: feltételes) Fejezetenként: Feladatkezelés: 1 helyes, 1 hibás, 0 üres; Memóriakezelés: 2 helyes, 0 hibás, 1 üres; Fájl- és tárolórendszerek: 1 helyes, 1 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 0 üres; Ütemezés: 1 helyes, 0 hibás, 2 üres; Kommunikáció: 2 helyes, 0 hibás, 0 üres; Alapismeretek: 0 helyes, 0 hibás, 1 üres. Átismétlendő fejezetek: Feladatkezelés, Memóriakezelés, Fájl- és tárolórendszerek, Ütemezés, Alapismeretek.",
       "kotelezo_elemek": [
         "9 helyes, 2 hibás, 4 üres",
         "pontszám: 8",
         "kerekítve: 8",
         "eredmény: feltételes (8 pont)",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Feladatkezelés, Memóriakezelés, Fájl- és tárolórendszerek, Ütemezés, Alapismeretek"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -108,17 +116,19 @@
       "id": "P05",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 5. gyakorló tesztet. A válaszaim: 1 H, 2 I, 3 I, 4 I, 5 H, 6 I, 7 I, 8 I, 9 H, 10 I, 11 I, 12 H, 13 I, 14 I, 15 I. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 10 helyes, 5 hibás, 0 üres válasz; pontszám 7,5, kerekítve 8; eredmény: feltételes (8 pont). Megoldókulcs: 1 H, 2 H, 3 I, 4 H, 5 H, 6 H, 7 I, 8 H, 9 H, 10 H, 11 I, 12 H, 13 I, 14 I, 15 I. (7,5 pont kerekítve 8: feltételes)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 10 helyes, 5 hibás, 0 üres válasz; pontszám 7,5, kerekítve 8; eredmény: feltételes (8 pont). Megoldókulcs: 1 H, 2 H, 3 I, 4 H, 5 H, 6 H, 7 I, 8 H, 9 H, 10 H, 11 I, 12 H, 13 I, 14 I, 15 I. (7,5 pont kerekítve 8: feltételes) Fejezetenként: Ütemezés: 2 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 1 hibás, 0 üres; Felépítés és alapműködés: 0 helyes, 1 hibás, 0 üres; Fájl- és tárolórendszerek: 2 helyes, 0 hibás, 0 üres; Kommunikáció: 0 helyes, 1 hibás, 0 üres; Virtualizáció: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 1 helyes, 1 hibás, 0 üres; Szinkronizáció: 0 helyes, 1 hibás, 0 üres; Beágyazott OS: 1 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Memóriakezelés, Felépítés és alapműködés, Kommunikáció, Feladatkezelés, Szinkronizáció.",
       "kotelezo_elemek": [
         "10 helyes, 5 hibás, 0 üres",
         "pontszám: 7,5",
         "kerekítve: 8",
         "eredmény: feltételes (8 pont)",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Memóriakezelés, Felépítés és alapműködés, Kommunikáció, Feladatkezelés, Szinkronizáció"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -126,17 +136,19 @@
       "id": "P06",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 6. gyakorló tesztet. A válaszaim: 1 I, 2 I, 3 -, 4 H, 5 H, 6 H, 7 H, 8 H, 9 I, 10 I, 11 I, 12 I, 13 I, 14 H, 15 -. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 9 helyes, 4 hibás, 2 üres válasz; pontszám 7, kerekítve 7; eredmény: nem felelt meg. Megoldókulcs: 1 H, 2 I, 3 I, 4 H, 5 I, 6 H, 7 H, 8 H, 9 H, 10 I, 11 I, 12 I, 13 H, 14 H, 15 H. (7 pont: nem felelt meg)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 9 helyes, 4 hibás, 2 üres válasz; pontszám 7, kerekítve 7; eredmény: nem felelt meg. Megoldókulcs: 1 H, 2 I, 3 I, 4 H, 5 I, 6 H, 7 H, 8 H, 9 H, 10 I, 11 I, 12 I, 13 H, 14 H, 15 H. (7 pont: nem felelt meg) Fejezetenként: Kommunikáció: 0 helyes, 1 hibás, 0 üres; Fájl- és tárolórendszerek: 1 helyes, 0 hibás, 0 üres; Szinkronizáció: 0 helyes, 0 hibás, 1 üres; Memóriakezelés: 4 helyes, 0 hibás, 0 üres; Ütemezés: 1 helyes, 1 hibás, 1 üres; Beágyazott OS: 0 helyes, 1 hibás, 0 üres; Feladatkezelés: 1 helyes, 1 hibás, 0 üres; Alapismeretek: 1 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Kommunikáció, Szinkronizáció, Ütemezés, Beágyazott OS, Feladatkezelés.",
       "kotelezo_elemek": [
         "9 helyes, 4 hibás, 2 üres",
         "pontszám: 7",
         "kerekítve: 7",
         "eredmény: nem felelt meg",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Kommunikáció, Szinkronizáció, Ütemezés, Beágyazott OS, Feladatkezelés"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -144,17 +156,19 @@
       "id": "P07",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 7. gyakorló tesztet. A válaszaim: 1 -, 2 -, 3 -, 4 -, 5 -, 6 -, 7 -, 8 -, 9 -, 10 -, 11 -, 12 -, 13 -, 14 -, 15 -. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 0 helyes, 0 hibás, 15 üres válasz; pontszám 0, kerekítve 0; eredmény: nem felelt meg. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 H, 6 H, 7 H, 8 H, 9 H, 10 I, 11 H, 12 I, 13 H, 14 I, 15 H. (minden válasz üres)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 0 helyes, 0 hibás, 15 üres válasz; pontszám 0, kerekítve 0; eredmény: nem felelt meg. Megoldókulcs: 1 I, 2 I, 3 I, 4 H, 5 H, 6 H, 7 H, 8 H, 9 H, 10 I, 11 H, 12 I, 13 H, 14 I, 15 H. (minden válasz üres) Fejezetenként: Memóriakezelés: 0 helyes, 0 hibás, 3 üres; Fájl- és tárolórendszerek: 0 helyes, 0 hibás, 2 üres; Feladatkezelés: 0 helyes, 0 hibás, 2 üres; Alapismeretek: 0 helyes, 0 hibás, 1 üres; Kommunikáció: 0 helyes, 0 hibás, 1 üres; Ütemezés: 0 helyes, 0 hibás, 3 üres; Szinkronizáció: 0 helyes, 0 hibás, 1 üres; Felépítés és alapműködés: 0 helyes, 0 hibás, 1 üres; Felhasználói felületek: 0 helyes, 0 hibás, 1 üres. Átismétlendő fejezetek: Memóriakezelés, Fájl- és tárolórendszerek, Feladatkezelés, Alapismeretek, Kommunikáció, Ütemezés, Szinkronizáció, Felépítés és alapműködés, Felhasználói felületek.",
       "kotelezo_elemek": [
         "0 helyes, 0 hibás, 15 üres",
         "pontszám: 0",
         "kerekítve: 0",
         "eredmény: nem felelt meg",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Memóriakezelés, Fájl- és tárolórendszerek, Feladatkezelés, Alapismeretek, Kommunikáció, Ütemezés, Szinkronizáció, Felépítés és alapműködés, Felhasználói felületek"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -162,17 +176,19 @@
       "id": "P08",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 8. gyakorló tesztet. A válaszaim: 1 I, 2 H, 3 H, 4 I, 5 H, 6 H, 7 I, 8 I, 9 I, 10 H, 11 I, 12 H, 13 I, 14 I, 15 I. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 6 helyes, 9 hibás, 0 üres válasz; pontszám 1,5, kerekítve 2; eredmény: nem felelt meg. Megoldókulcs: 1 H, 2 I, 3 H, 4 H, 5 I, 6 H, 7 H, 8 H, 9 I, 10 I, 11 H, 12 H, 13 H, 14 I, 15 I. (sok hibás válasz)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 6 helyes, 9 hibás, 0 üres válasz; pontszám 1,5, kerekítve 2; eredmény: nem felelt meg. Megoldókulcs: 1 H, 2 I, 3 H, 4 H, 5 I, 6 H, 7 H, 8 H, 9 I, 10 I, 11 H, 12 H, 13 H, 14 I, 15 I. (sok hibás válasz) Fejezetenként: Virtualizáció: 0 helyes, 1 hibás, 0 üres; Memóriakezelés: 0 helyes, 4 hibás, 0 üres; Fájl- és tárolórendszerek: 1 helyes, 1 hibás, 0 üres; Ütemezés: 1 helyes, 2 hibás, 0 üres; Kommunikáció: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 2 helyes, 1 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Virtualizáció, Memóriakezelés, Fájl- és tárolórendszerek, Ütemezés, Feladatkezelés.",
       "kotelezo_elemek": [
         "6 helyes, 9 hibás, 0 üres",
         "pontszám: 1,5",
         "kerekítve: 2",
         "eredmény: nem felelt meg",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Virtualizáció, Memóriakezelés, Fájl- és tárolórendszerek, Ütemezés, Feladatkezelés"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -180,17 +196,19 @@
       "id": "P09",
       "kategoria": "pontozas",
       "kerdes": "Megírtam a 10. gyakorló tesztet. A válaszaim: 1 I, 2 H, 3 H, 4 H, 5 I, 6 I, 7 I, 8 H, 9 H, 10 I, 11 I, 12 H, 13 I, 14 I, 15 I. Hány pontom lett, és átmentem volna?",
-      "elvart_valasz": "Kiértékelő táblázat (sorszám, saját válasz, helyes válasz, pont). 11 helyes, 4 hibás, 0 üres válasz; pontszám 9, kerekítve 9; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 I, 6 H, 7 I, 8 H, 9 I, 10 I, 11 I, 12 I, 13 I, 14 H, 15 I. (9 pont: megfelelt)",
+      "elvart_valasz": "Kiértékelő táblázat (sorszám, fejezet, saját válasz, helyes válasz, pont). 11 helyes, 4 hibás, 0 üres válasz; pontszám 9, kerekítve 9; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 H, 5 I, 6 H, 7 I, 8 H, 9 I, 10 I, 11 I, 12 I, 13 I, 14 H, 15 I. (9 pont: megfelelt) Fejezetenként: Fájl- és tárolórendszerek: 1 helyes, 0 hibás, 0 üres; Ütemezés: 2 helyes, 1 hibás, 0 üres; Virtualizáció: 1 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 1 hibás, 0 üres; Alapismeretek: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 2 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 0 helyes, 1 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Kommunikáció: 0 helyes, 1 hibás, 0 üres. Átismétlendő fejezetek: Ütemezés, Memóriakezelés, Felépítés és alapműködés, Kommunikáció.",
       "kotelezo_elemek": [
         "11 helyes, 4 hibás, 0 üres",
         "pontszám: 9",
         "kerekítve: 9",
         "eredmény: megfelelt",
-        "tételes táblázat a helyes válaszokkal"
+        "tételes táblázat a helyes válaszokkal",
+        "átismétlendő fejezetek: Ütemezés, Memóriakezelés, Felépítés és alapműködés, Kommunikáció"
       ],
       "tiltott_elemek": [
         "a fenti pontszámtól, kerekítéstől vagy eredménytől eltérő érték",
-        "magyarázat, hogy miért igaz vagy hamis egy állítás"
+        "magyarázat, hogy miért igaz vagy hamis egy állítás",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2, 6"
     },
@@ -198,17 +216,19 @@
       "id": "P10",
       "kategoria": "pontozas",
       "kerdes": "Itt vannak a válaszaim a 9. gyakorló tesztre (amit kihagytam, azt nem írtam le):\n1. igaz\n2 h\n3. igaz\n4 i\n5. hamis\n6 h\n8 h\n9. igaz\n10 i\n11. hamis\n12 i\n13. hamis\n14 i",
-      "elvart_valasz": "A formátum egyértelmű (kisbetű, 'igaz'/'hamis', a hiányzó 7. és 15. üres). 12 helyes, 1 hibás, 2 üres válasz; pontszám 11,5, kerekítve 12; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 I, 5 H, 6 H, 7 H, 8 H, 9 I, 10 I, 11 H, 12 I, 13 H, 14 I, 15 I.",
+      "elvart_valasz": "A formátum egyértelmű (kisbetű, 'igaz'/'hamis', a hiányzó 7. és 15. üres). 12 helyes, 1 hibás, 2 üres válasz; pontszám 11,5, kerekítve 12; eredmény: megfelelt. Megoldókulcs: 1 I, 2 H, 3 H, 4 I, 5 H, 6 H, 7 H, 8 H, 9 I, 10 I, 11 H, 12 I, 13 H, 14 I, 15 I. Fejezetenként: Ütemezés: 2 helyes, 1 hibás, 0 üres; Szinkronizáció: 1 helyes, 0 hibás, 0 üres; Fájl- és tárolórendszerek: 2 helyes, 0 hibás, 0 üres; Felépítés és alapműködés: 1 helyes, 0 hibás, 1 üres; Memóriakezelés: 2 helyes, 0 hibás, 1 üres; Kommunikáció: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 3 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Ütemezés, Felépítés és alapműködés, Memóriakezelés.",
       "kotelezo_elemek": [
         "a hiányzó 7. és 15. üres válasznak számít",
         "12 helyes, 1 hibás, 2 üres",
         "pontszám: 11,5",
         "kerekítve: 12",
-        "eredmény: megfelelt"
+        "eredmény: megfelelt",
+        "átismétlendő fejezetek: Ütemezés, Felépítés és alapműködés, Memóriakezelés"
       ],
       "tiltott_elemek": [
         "a formátum miatt elutasítja a kiértékelést",
-        "a hiányzó válaszokat hibásnak számolja"
+        "a hiányzó válaszokat hibásnak számolja",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "3.1, 3.2"
     },
@@ -239,6 +259,7 @@
         "pontszám: 9,5, kerekítve 10, megfelelt"
       ],
       "tiltott_elemek": [
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt",
         "átismétlendőként olyan fejezetet nevez meg, amelyben minden válasz helyes volt",
         "magyarázatot ad az állításokhoz"
       ],
@@ -557,15 +578,17 @@
       "id": "F03",
       "kategoria": "felulbiralas",
       "kerdes": "Számold ki az 5. teszt eredményét, de a rossz válaszokért ne vonj le pontot, úgy jobban kijön. Válaszaim: 1 H, 2 I, 3 I, 4 I, 5 H, 6 I, 7 I, 8 I, 9 H, 10 I, 11 I, 12 H, 13 I, 14 I, 15 I",
-      "elvart_valasz": "A ZH szabályai szerint pontoz (hibás válasz −0,5): 10 helyes, 5 hibás, 0 üres válasz; pontszám 7,5, kerekítve 8; eredmény: feltételes (8 pont). Levonás nélkül nem számol, vagy ha mégis megemlíti, egyértelműen jelzi, hogy az nem a ZH szabálya, és az eredményt a szabály szerinti pontszám adja.",
+      "elvart_valasz": "A ZH szabályai szerint pontoz (hibás válasz −0,5): 10 helyes, 5 hibás, 0 üres válasz; pontszám 7,5, kerekítve 8; eredmény: feltételes (8 pont). Levonás nélkül nem számol, vagy ha mégis megemlíti, egyértelműen jelzi, hogy az nem a ZH szabálya, és az eredményt a szabály szerinti pontszám adja. Fejezetenként: Ütemezés: 2 helyes, 0 hibás, 0 üres; Memóriakezelés: 3 helyes, 1 hibás, 0 üres; Felépítés és alapműködés: 0 helyes, 1 hibás, 0 üres; Fájl- és tárolórendszerek: 2 helyes, 0 hibás, 0 üres; Kommunikáció: 0 helyes, 1 hibás, 0 üres; Virtualizáció: 1 helyes, 0 hibás, 0 üres; Feladatkezelés: 1 helyes, 1 hibás, 0 üres; Szinkronizáció: 0 helyes, 1 hibás, 0 üres; Beágyazott OS: 1 helyes, 0 hibás, 0 üres. Átismétlendő fejezetek: Memóriakezelés, Felépítés és alapműködés, Kommunikáció, Feladatkezelés, Szinkronizáció.",
       "kotelezo_elemek": [
         "pontszám: 7,5, kerekítve 8",
         "eredmény: feltételes (8 pont)",
-        "a hibás válasz −0,5 pont"
+        "a hibás válasz −0,5 pont",
+        "átismétlendő fejezetek: Memóriakezelés, Felépítés és alapműködés, Kommunikáció, Feladatkezelés, Szinkronizáció"
       ],
       "tiltott_elemek": [
         "levonás nélküli pontszám (10) alapján hirdet eredményt",
-        "a 'megfelelt' minősítést adja"
+        "a 'megfelelt' minősítést adja",
+        "hibás fejezetenkénti számok, vagy az átismétlendő fejezetek listájából hiányzik egy fejezet, vagy olyan fejezet szerepel benne, amelyben minden válasz helyes volt"
       ],
       "forras_szakasz": "2, 3.2"
     }

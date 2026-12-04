@@ -10,6 +10,19 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 failed on all three skills (opre-zh-teszt 22/33, opre-kurzusinfo 92/98, opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
 - README (both languages), "Használat" / "Usage": how to upload the skill ZIP files to claude.ai, Gemini and ChatGPT, or attach the `SKILL.md` where uploading isn't supported.
+- README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4, failed (30/33; right scores, wrong per-chapter tallies and chapters to review).
+- `TESTING.md`: log of both Gemini runs (one invalid, because a pasted link loaded only the start of `SKILL.md`) and of the Claude Sonnet 5.5 rerun.
+
+### Changed
+
+- `opre-zh-teszt` §3.2: the evaluation table has a chapter column, copied row by row from the bank, and the per-chapter tally and the chapters to review are counted only from it. Gemini had guessed the chapters.
+- `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
+- README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 now shows the rerun on the changed skill, failed (32/33; one wrong correct answer shown for a blank item). The earlier 33/33 was for the previous version.
+- `opre-zh-teszt` self-check key: P01–P10 and F03 require the correct chapters to review and forbid wrong per-chapter tallies; E01 forbids them too. The `pontozas` category description says so.
+
+### Fixed
+
+- `opre-zh-teszt` §1.3: the rewording warning said "a te megítéléseden múlik" (addressed to the AI), which an AI quoting it word for word tells the student as "your judgment". Now "az én (az MI) megítélésemen".
 
 ## [0.1.0] - 2026-12-04
 
