@@ -20,16 +20,6 @@ Each skill folder has a `SKILL.md` (the skill itself) and a `tesztek/` folder (t
 
 The skills work with the AI assistant of the student's choice (for example claude.ai).
 
-### Download
-
-Each skill can be downloaded as a ZIP file from the latest release:
-
-- [opre-kurzusinfo.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-kurzusinfo.zip): course organisation
-- [opre-fogalmak.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-fogalmak.zip): the course glossary
-- [opre-zh-teszt.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-zh-teszt.zip): practice tests for the first part of the midterm (ZH)
-
-Each ZIP file contains the skill folder: the `SKILL.md` and the `tesztek/` folder.
-
 ### Uploading to your AI assistant
 
 You can upload the ZIP files to AI systems that support uploading skills:

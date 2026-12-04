@@ -19,6 +19,9 @@ node_modules/
 dist/
 build/
 
+# Raw outputs of self-check runs (kept local)
+evaluations/
+
 # Secrets and local settings
 .env
 .claude/settings.local.json

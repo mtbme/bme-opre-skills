@@ -18,16 +18,6 @@ Minden skill mappájában ott van a `SKILL.md` (maga a skill) és a `tesztek/` m
 
 A skillek a hallgató által választott MI-asszisztenssel (például a claude.ai-jal) használhatók.
 
-### Letöltés
-
-Minden skill egy ZIP-fájlként tölthető le a legfrissebb kiadásból (release):
-
-- [opre-kurzusinfo.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-kurzusinfo.zip): a tantárgy szervezési tudnivalói
-- [opre-fogalmak.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-fogalmak.zip): a tantárgy fogalomtára
-- [opre-zh-teszt.zip](https://github.com/mtbme/bme-opre-skills/releases/latest/download/opre-zh-teszt.zip): gyakorló tesztek a ZH első részéhez
-
-Egy ZIP-fájl a skill mappáját tartalmazza: a `SKILL.md`-t és a `tesztek/` mappát.
-
 ### Feltöltés az MI-asszisztensbe
 
 A ZIP-fájlok feltölthetők azokba az MI-rendszerekbe, amelyek támogatják a skillek feltöltését:
