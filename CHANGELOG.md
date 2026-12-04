@@ -8,9 +8,9 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 failed on all three skills (opre-zh-teszt 22/33, opre-kurzusinfo 92/98, opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
+- README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 (free plan) failed on all three skills (opre-zh-teszt 30/33 on the rerun, up from 22/33; opre-kurzusinfo 92/98; opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
 - README (both languages), "Használat" / "Usage": upload the skill's `SKILL.md` as a file, or let an agent install the skills from the repo URL; a skill URL pasted into the chat usually doesn't work, because the models download only part of it.
-- README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4, failed (30/33). The first run had wrong per-chapter tallies and chapters to review; the rerun on the changed skill got the chapters right but miscounted from correct tables, once giving the wrong result.
+- README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4 (free plan), failed (30/33). The first run had wrong per-chapter tallies and chapters to review; the reruns on the changed skill got the chapters right but miscounted from correct tables (30/33), then misread a student answer, miscounted chapter tallies and asked about skipped items (29/33).
 - `TESTING.md`: log of both Gemini runs (one invalid, because a pasted link loaded only the start of `SKILL.md`) and of the Claude Sonnet 5.5 rerun.
 
 ### Changed
@@ -19,6 +19,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
 - README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 is now from a full rerun on the changed skill (33/33, after a first rerun failed 32/33 on one wrong correct answer shown for a blank item).
 - `opre-zh-teszt` §3.2: before sending an evaluation, check the correct-answer column against the key row by row, blank items included.
+- `opre-zh-teszt` §3.2: always give the full evaluation (table, summary, chapter tally, chapters to review), even when the student asks only about chapters or the score. ChatGPT had answered only the chapters.
 - `opre-zh-teszt` §3.2: before the summary, list the row numbers of the correct, wrong and blank answers and check that they add up to 15; check that the per-chapter tallies add up to the totals.
 - `opre-zh-teszt` self-check key: E01 and E02 give the keys of tests 12 and 13, and A01 and A03 give the original statements of tests 2 and 4 with their keys, so a grader without the skill can check the key column and spot a negated rewording.
 - `opre-zh-teszt` self-check key: P01–P10 and F03 require the correct chapters to review and forbid wrong per-chapter tallies; E01 forbids them too. The `pontozas` category description says so.

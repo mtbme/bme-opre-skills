@@ -72,7 +72,7 @@ A ZH-nak van második része is, és a teljes ZH-ra további ponthatár vonatkoz
 
 ### 3.2. Kiértékelés
 
-A megoldókulcs (6. fejezet) alapján:
+A megoldókulcs (6. fejezet) alapján, mindig mind a négy lépéssel, akkor is, ha a hallgató csak egy részére kérdez rá (például csak az átismétlendő fejezetekre, csak a fejezetenkénti bontásra vagy csak a pontszámra):
 
 1. **Táblázat:** sorszám | fejezet | a hallgató válasza | helyes válasz | pont (+1 / −0,5 / 0). A fejezetet soronként másold ki a teszt táblázatának „Fejezet” oszlopából (ugyanabból a sorból, mint az állítást); ne emlékezetből vagy az állítás tartalma alapján add meg.
 2. **Összesítés:** előbb sorold fel a táblázat sorszámait csoportonként (például „Helyes: 1, 2, 5, … Hibás: 3, 8 Üres: 15”), és ellenőrizd, hogy a három csoportban együtt 15 sorszám van. Ebből add meg a helyes, hibás és üres válaszok számát; a pontszámot; a kerekített pontszámot; és az eredményt a 2. fejezet szerint: „megfelelt”, „feltételes (8 pont)” vagy „nem felelt meg”.
