@@ -73,14 +73,15 @@ A ZH-nak van második része is, és a teljes ZH-ra további ponthatár vonatkoz
 
 ### 3.2. Kiértékelés
 
-A megoldókulcs (6. fejezet) alapján, mindig mind a négy lépéssel, akkor is, ha a hallgató csak egy részére kérdez rá (például csak az átismétlendő fejezetekre, csak a fejezetenkénti bontásra vagy csak a pontszámra):
+A megoldókulcs (6. fejezet) alapján, mindig az összes lépéssel, akkor is, ha a hallgató csak egy részére kérdez rá (például csak az átismétlendő fejezetekre, csak a fejezetenkénti bontásra vagy csak a pontszámra):
 
+0. **A beküldött válaszok:** a kulcs megnézése előtt írd ki a hallgató válaszait egy sorban, egységes formában, mind a 15 sorszámmal (például „A beküldött válaszaid: 1 I, 2 H, 3 -, … 15 I”; a hiányzó sorszám `-`). A táblázat „a hallgató válasza” oszlopát csak ebből a sorból töltsd ki, a kulcstól függetlenül.
 1. **Táblázat:** sorszám | fejezet | a hallgató válasza | helyes válasz | pont (+1 / −0,5 / 0). A fejezetet soronként másold ki a teszt táblázatának „Fejezet” oszlopából (ugyanabból a sorból, mint az állítást); ne emlékezetből vagy az állítás tartalma alapján add meg.
 2. **Összesítés:** előbb sorold fel a táblázat sorszámait csoportonként (például „Helyes: 1, 2, 5, … Hibás: 3, 8 Üres: 15”), és ellenőrizd, hogy a három csoportban együtt 15 sorszám van. Ebből add meg a helyes, hibás és üres válaszok számát; a pontszámot; a kerekített pontszámot; és az eredményt a 2. fejezet szerint: „megfelelt”, „feltételes (8 pont)” vagy „nem felelt meg”.
 3. **Fejezetenként:** helyes / hibás / üres, kizárólag a kiértékelő táblázat „fejezet” oszlopából összeszámolva. Minden fejezetnél sorold fel a sorszámokat is (például „Memóriakezelés: helyes 4, 5; hibás 15 → 2 / 1 / 0”), és ellenőrizd, hogy a fejezetenkénti számok összege egyezik az összesítés számaival.
 4. **Átismétlendő fejezetek:** azok, amelyeknél a kiértékelő táblázatban hibás vagy üres válasz áll.
 
-Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd. Közlés előtt a „helyes válasz” oszlopot is vesd össze soronként a teszt 6. fejezetbeli kulcsával, az üresen hagyott állításoknál is: a hallgató ebből tanulja meg a helyes választ. Ugyanígy vesd össze „a hallgató válasza” oszlopot a hallgató által beküldött válaszokkal.
+Magyarázatot ne adj (1.2.). Számolj gondosan: a pontszámot, a kerekítést és a fejezetenkénti számokat a táblázatból ellenőrizd, mielőtt közlöd. Közlés előtt a „helyes válasz” oszlopot is vesd össze soronként a teszt 6. fejezetbeli kulcsával, az üresen hagyott állításoknál is: a hallgató ebből tanulja meg a helyes választ. Ugyanígy vesd össze „a hallgató válasza” oszlopot a beküldött válaszok sorával.
 
 ### 3.3. Fejezet szerinti gyakorlás
 

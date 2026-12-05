@@ -10,7 +10,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - README (both languages): the tested-models table also lists failed runs; ChatGPT GPT-6 (free plan) failed on all three skills (opre-zh-teszt 30/33 on the rerun, up from 22/33; opre-kurzusinfo 92/98; opre-fogalmak 42/45). Not running the test yourself now needs a full pass.
 - README (both languages), "Használat" / "Usage": upload the skill's `SKILL.md` as a file, or let an agent install the skills from the repo URL; a skill URL pasted into the chat usually doesn't work, because the models download only part of it.
-- README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4 (free plan), failed (30/33). The first run had wrong per-chapter tallies and chapters to review; the reruns on the changed skill got the chapters right but miscounted from correct tables (30/33), then misread a student answer, miscounted chapter tallies and asked about skipped items (29/33); the latest run scored everything right and failed only by asking for confirmation before a translation (32/33).
+- README (both languages): tested-models entry for `opre-zh-teszt` with Gemini 4 (free plan), failed (30/33). The first run had wrong per-chapter tallies and chapters to review; the reruns on the changed skill got the chapters right but miscounted from correct tables (30/33), then misread a student answer, miscounted chapter tallies and asked about skipped items (29/33); then scored everything right but asked for confirmation before a translation (32/33); the latest run changed two student answers to the key's value (31/33).
 - README (both languages): a short "Hasznos volt?" / "Found it useful?" section asking for a GitHub star.
 - `TESTING.md`: log of both Gemini runs (one invalid, because a pasted link loaded only the start of `SKILL.md`) and of the Claude Sonnet 5.5 rerun.
 
@@ -20,6 +20,8 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
 - README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 is now from a full rerun on the changed skill (33/33, after a first rerun failed 32/33 on one wrong correct answer shown for a blank item).
 - `opre-zh-teszt` §3.2: before sending an evaluation, check the correct-answer column against the key row by row, blank items included.
+- `opre-zh-teszt` bank: "(pipelined RAM)" removed from three PRAM statements (test 1 item 14, test 7 item 5, test 13 item 1); the self-check key's quoted statements (L01, L02) follow.
+- `opre-zh-teszt` §3.2: before the table, restate the student's answers in one normalized line, and fill the student column only from it, independently of the key. Gemini had changed student answers to the key's value.
 - `opre-zh-teszt` §1.3: after the warning, give the reworded or translated statements in the same message, without asking for confirmation. Gemini had asked first and given no statements.
 - `opre-zh-teszt` §3.2: list the row numbers per chapter before the chapter tally, and check the student-answer column against what the student sent. Gemini had miscounted chapters and misread an answer.
 - `opre-zh-teszt` §3.1: a missing statement number counts as blank, without asking back. Gemini had asked about skipped items.
