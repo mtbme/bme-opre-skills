@@ -17,6 +17,7 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- README (both languages): simpler self-check steps (give the skill, attach the questions file, paste or upload the answers for the grader; the separate "what you need", "continue" and save-to-file steps and the "let us know" step are gone); the warning that the skills don't replace the lecture notes, lectures and Moodle is in bold; above the tested-models table, a note that "failed" doesn't mean the model is unusable, only that its limits matter; in the fallback list, don't rely on the skill for important questions until a run passes.
 - `opre-zh-teszt` §3.2: the evaluation table has a chapter column, copied row by row from the bank, and the per-chapter tally and the chapters to review are counted only from it. Gemini had guessed the chapters.
 - `opre-zh-teszt` §1.1, §3.3, §3.4: when asked for negated statements or the real ZH questions, offer another practice test (and don't offer rewording unasked); chapter practice says up front that it gives no pass/fail status.
 - README (both languages): the `opre-zh-teszt` entry for Claude Sonnet 5.5 is now from a full rerun on the changed skill (33/33, after a first rerun failed 32/33 on one wrong correct answer shown for a blank item).

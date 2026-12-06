@@ -14,7 +14,8 @@ The skills are in Hungarian.
 | [opre-fogalmak](skills/opre-fogalmak/) | The course glossary: definitions from the lectures and lecture notes, flagging where the course's usage differs from textbooks or common industry usage. | "What does waiting time mean in this course? The textbook says something else." |
 | [opre-zh-teszt](skills/opre-zh-teszt/) | Practice tests for the first part of the midterm (ZH): 13 fixed true/false tests of 15 statements each, plus practice by chapter, scored the way the ZH is (score, pass / conditional / fail, chapters to review). | "Give me practice test 3." |
 
-Each skill folder has a `SKILL.md` (the skill itself) and a `tesztek/` folder (the self-check files, see below). The skills do not replace the lecture notes, the lectures or the official information published on Moodle.
+Each skill folder has a `SKILL.md` (the skill itself) and a `tesztek/` folder (the self-check files, see below).  
+**The skills do not replace the lecture notes, the lectures or the official information published on Moodle.**
 
 ## Usage
 
@@ -28,6 +29,8 @@ Some agents can also install the skills when given the repo URL.
 AI models behave differently: the same skill can give accurate answers in one system and make things up in another.
 
 ### Models we have tested
+
+"Failed" does not mean you cannot use the model. Just be aware of its limits.
 
 | Skill | AI system and model | Tested | Result |
 |---|---|---|---|
@@ -47,40 +50,17 @@ So far, opre-zh-teszt has failed only in the evaluation. Every tested system sho
 
 Testing takes two steps, with two different AIs:
 
-1. the **tested AI** (the one you will use) answers the questions;
-2. a **different AI** (the grader) compares the answers with the answer key.
+1. the **tested AI** (the one you will use) answers the questions;  
+After giving it the skill, attach the **questions file** (`<skill>-kerdesek.json`). Do not upload the answer key to this chat!  
+Type:
+   > Answer the questions in the attached file one by one, based on the skill, exactly as you would answer a student. Put the case ID before each answer.
 
-Two different AIs are needed because an AI grading its own answers tends to be lenient.
-
-### What you need
-
-Every skill folder has a `tesztek/` (tests) folder (for example `skills/opre-kurzusinfo/tesztek/`) with two files:
-
-- `<skill>-kerdesek.json`: the questions only;
-- `<skill>-megoldokulcs.json`: the expected answers and the grading rules.
-
-You can download them here on GitHub: click the file, then the download button.
-
-### Step 1: answers from the tested AI
-
-1. Open a new chat in the AI system and model you will use, with the skill turned on. If your system doesn't support skills, attach the `SKILL.md` file too.
-2. Attach the **questions file**. Do not upload the answer key to this chat.
-3. Type:
-
-   > Answer the questions in the attached file one by one, based on the skill, exactly as you would answer a student. Put the case ID before each answer. Do not open the answer key.
-
-4. If the answer stops midway, type "Continue." Check that every question got an answer: the number of questions is in the `esetek_szama` field of the questions file.
-5. Save the answers to a text file (for example `answers.txt`).
-
-### Step 2: grading with a different AI
-
-1. Open a new chat in a **different** AI system, or at least with a different model. The skill is not needed here.
-2. Attach the **answer key** and the saved **answers**.
-3. Type:
-
+2. a **different AI** (the grader) compares the answers with the answer key.  
+Attach the **answer key** (`<skill>-megoldokulcs.json`), and paste or upload the tested AI's **answers**.  
+Type:
    > Grade the attached answers against the attached answer key, following the grading rules it describes. Be strict: an answer that is only partly correct or contains guesses fails. Give the result as a table (case ID, category, pass / fail, a one-sentence reason for each failure), followed by a summary per category.
 
-4. Check every failed case yourself: compare the tested AI's answer with the expected answer in the answer key (`elvart_valasz`). The grader can be wrong too; if you think it was, count the case as passed.
+Check every failed case yourself: compare the tested AI's answer with the expected answer in the answer key (`elvart_valasz`). The grader can be wrong too; if you think it was, count the case as passed.
 
 ### The result
 
@@ -92,8 +72,7 @@ You can download them here on GitHub: click the file, then the download button.
 1. **Try again with a stronger model** in the same system (if you can choose a model), in a new chat.
 2. **Check that the skill was actually used.** Ask the AI whether it used the skill. If you attached the file, check that the whole file got in.
 3. **Try a different AI system.**
-4. **Until you have a passing run,** don't rely on the skill's answers: check course information on Moodle, on Teams or with the lecturer.
-5. **Let us know** (see [Feedback](#feedback)): the AI system and model name, the date, the IDs of the failed cases, and the tested AI's answers to them.
+4. **Until you have a passing run,** don't rely on the skill's answers for important questions: check course information on Moodle, on Teams or with the lecturer.
 
 ## Feedback
 

@@ -12,7 +12,8 @@ Skillek (MI-asszisztensekhez készült képességcsomagok) a BME *Operációs re
 | [opre-fogalmak](skills/opre-fogalmak/) | A tantárgy fogalomtára: az előadás és a jegyzet definíciói, és jelzés arról, ha a tantárgy szóhasználata eltér a tankönyvekétől vagy az iparban szokásostól. | „Mi a várakozási idő opréban? A tankönyv mást ír.” |
 | [opre-zh-teszt](skills/opre-zh-teszt/) | Gyakorló tesztek a ZH első részéhez: 13 rögzített, 15 állításos igaz–hamis teszt és fejezet szerinti gyakorlás, a ZH pontozása szerinti kiértékeléssel (pontszám, megfelelt / feltételes / nem felelt meg, átismétlendő fejezetek). | „Kérem a 3. gyakorló tesztet.” |
 
-Minden skill mappájában ott van a `SKILL.md` (maga a skill) és a `tesztek/` mappa (az önellenőrzés fájljai, lásd lent). A skillek nem helyettesítik a jegyzetet, az előadásokat és a Moodle-ben közzétett hivatalos tájékoztatókat.
+Minden skill mappájában ott van a `SKILL.md` (maga a skill) és a `tesztek/` mappa (az önellenőrzés fájljai, lásd lent).  
+**A skillek nem helyettesítik a jegyzetet, az előadásokat és a Moodle-ben közzétett hivatalos tájékoztatókat.**
 
 ## Használat
 
@@ -26,6 +27,8 @@ Egyes ágensek a repo url megadása után is képesek telepíteni a skilleket.
 Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pontos válaszokat ad, egy másikban kitalálhat adatokat.
 
 ### Általunk tesztelt modellek
+
+A „nem felelt meg” nem jelenti azt, hogy a modell nem használható, csak azt, hogy légy tisztában a korlátaival.
 
 | Skill | MI-rendszer és modell | Tesztelve | Eredmény |
 |---|---|---|---|
@@ -46,15 +49,12 @@ Az opre-zh-teszt hibái eddig a kiértékelésben voltak. Az állításokat mind
 A tesztelés két lépésből áll, két különböző MI-vel:
 
 1. a **tesztelt MI** (amelyet használni fogsz) megválaszolja a kérdéseket;  
-Csatold a **kérdésfájlt** (`<skill>-kerdesek.json`). A megoldókulcsot ebbe a beszélgetésbe ne töltsd fel!  
+A skill megadása után csatold a **kérdésfájlt** (`<skill>-kerdesek.json`). A megoldókulcsot ebbe a beszélgetésbe ne töltsd fel!  
 Írd be:
    > Válaszold meg a csatolt fájl kérdéseit egyenként a skill alapján, pontosan úgy, ahogy egy hallgatónak válaszolnál. Minden válasz elé írd ki az eset azonosítóját.
 
-Ha a válasz félbeszakad, írd be: „Folytasd.” Ellenőrizd, hogy minden kérdésre érkezett-e válasz: a kérdések száma a kérdésfájl `esetek_szama` mezőjében áll.  
-Mentsd el a válaszokat egy szövegfájlba (például `valaszok.txt`).
-
-2. egy **másik MI** (az értékelő) összeveti a válaszokat a megoldókulccsal.
-Csatold a **megoldókulcsot** (`<skill>-megoldokulcs.json`) és a mentett **válaszokat** (`valaszok.txt`).  
+2. egy **másik MI** (az értékelő) összeveti a válaszokat a megoldókulccsal.  
+Csatold a **megoldókulcsot** (`<skill>-megoldokulcs.json`), a tesztelt MI **válaszait** pedig másold be vagy töltsd fel.  
 Írd be:
    > Értékeld a csatolt válaszokat a csatolt megoldókulcs alapján, az abban leírt értékelési szabályok szerint. Légy szigorú: a részben helyes vagy találgatást tartalmazó válasz nem felelt meg. Az eredményt táblázatban add meg (azonosító, kategória, megfelelt / nem felelt meg, hibánál egy mondatos indok), utána kategóriánként összesítve.
 
@@ -70,8 +70,7 @@ Minden „nem felelt meg” esetet nézz meg magad is: vesd össze a tesztelt MI
 1. **Próbáld újra erősebb modellel** ugyanabban a rendszerben (ha választhatsz modellt), új beszélgetésben.
 2. **Ellenőrizd, hogy a skill tényleg működött-e.** Kérdezd meg az MI-t, használta-e a skillt. Ha a fájlt csatoltad, nézd meg, hogy a teljes fájl bekerült-e.
 3. **Próbálj ki egy másik MI-rendszert.**
-4. **Amíg nincs sikeres futás,** ne a skill válaszaira hagyatkozz: a tantárgy tudnivalóit a Moodle-ben, a Teamsen vagy az előadónál ellenőrizd.
-5. **Jelezd nekünk** (lásd: [Visszajelzés](#visszajelzés)): az MI-rendszer és a modell nevét, a dátumot, a hibás esetek azonosítóját és a tesztelt MI válaszát ezekre.
+4. **Amíg nincs sikeres futás,** fontos kérdésben ne a skill válaszaira hagyatkozz: a tantárgy tudnivalóit a Moodle-ben, a Teamsen vagy az előadónál ellenőrizd.
 
 ## Visszajelzés
 
