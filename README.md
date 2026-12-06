@@ -32,12 +32,12 @@ Az MI-modellek eltérően viselkednek: ugyanaz a skill az egyik rendszerben pont
 | Skill | MI-rendszer és modell | Tesztelve | Eredmény |
 |---|---|---|---|
 | opre-fogalmak (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (45/45; értékelő: Claude Opus 5.5) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (33/33; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Claude Code, Claude Sonnet 5.5 | 2026-12-06 | minden eset megfelelt (33/33; értékelő: Claude Opus 5.5, szkripttel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | Claude Code, Claude Sonnet 5.5 | 2026-12-04 | minden eset megfelelt (98/98; értékelő: Claude Opus 5.5) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT (ingyenes csomag), GPT-6 | 2026-12-04 | **nem felelt meg** (30/33; a pontozás minden esetben helyes, de ha a hallgató csak az átismétlendő fejezetekre kérdezett rá, nem adott pontszámot és eredményt; értékelő: Claude Opus 5.5, szkripttel és kézzel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | ChatGPT (ingyenes csomag), GPT-6 | 2026-12-06 | **nem felelt meg** (30/33; egy esetben téves helyes választ mutatott, ezért hibás eredményt adott: „feltételes” a „megfelelt” helyett; egy esetben hibás a fejezetenkénti bontás; egy átfogalmazott állítás igazságértéke megváltozott; szkripttel és kézzel ellenőrizve) |
 | opre-kurzusinfo (tudásanyag: 2026-11-16) | ChatGPT (ingyenes csomag), GPT-6 | 2026-12-04 | **nem felelt meg** (92/98; kötelező részletek hiányoztak, kitalált adat nem volt; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
 | opre-fogalmak (tudásanyag: 2026-12-04) | ChatGPT (ingyenes csomag), GPT-6 | 2026-12-04 | **nem felelt meg** (42/45; értékelő: Claude Opus 5.5, kézzel ellenőrizve) |
-| opre-zh-teszt (tudásanyag: 2026-12-04) | Gemini (ingyenes csomag), Gemini 4 | 2026-12-04 | **nem felelt meg** (31/33; két kiértékelésben a hallgató egy-egy válaszát a kulcs szerinti értékre írta át, ezért magasabb pontszámot adott; értékelő: Claude Opus 5.5, szkripttel és kézzel ellenőrizve) |
+| opre-zh-teszt (tudásanyag: 2026-12-04) | Gemini (ingyenes csomag), Gemini 4 | 2026-12-06 | minden eset megfelelt (33/33; szkripttel és kézzel ellenőrizve) |
 
 Egy eredmény a skillnek arra a változatára érvényes, amelyet teszteltünk. Ha azóta új változat jelent meg, vagy más modellt használsz, futtasd le magad a tesztet. Ha egy rendszer „nem felelt meg” eredményt kapott, abban a rendszerben ne a skill válaszai alapján dönts. (Az opre-kurzusinfo és az opre-fogalmak ChatGPT-tesztjében a skillt a GitHubról olvasta be, nem csatolt fájlként.)
 
