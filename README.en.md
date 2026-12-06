@@ -23,11 +23,9 @@ Some agents can also install the skills when given the repo URL.
 
 **IMPORTANT** A skill URL pasted into the chat usually doesn't work, because the models download only part of the content.
 
-After uploading, run the self-check (see below) to see whether the skill works reliably in your AI system.
-
 ## Self-check: does the skill work reliably in your AI system?
 
-AI models behave differently: the same skill can give accurate answers in one system and make things up in another. That is why every skill comes with a test set. Before you make decisions based on a skill's answers (for example, whether to take the retake midterm, pótZH), run the test in the AI system you will use. Run it again when a new version of the skill comes out or when you switch to another model. If your AI system and model are among the [models we have tested](#models-we-have-tested) and every case passed there, you don't need to run the test.
+AI models behave differently: the same skill can give accurate answers in one system and make things up in another.
 
 ### Models we have tested
 
@@ -39,9 +37,11 @@ AI models behave differently: the same skill can give accurate answers in one sy
 | opre-zh-teszt (knowledge as of 2026-12-04) | ChatGPT (free plan), GPT-6 | 2026-12-06 | **failed** (30/33; once it showed a wrong correct answer and so gave the wrong result, "feltételes" instead of "megfelelt"; once the per-chapter tally was wrong; one reworded statement changed its truth value; checked by script and by hand) |
 | opre-kurzusinfo (knowledge as of 2026-11-16) | ChatGPT (free plan), GPT-6 | 2026-12-04 | **failed** (92/98; required details missing, no made-up information; grader: Claude Opus 5.5, checked by hand) |
 | opre-fogalmak (knowledge as of 2026-12-04) | ChatGPT (free plan), GPT-6 | 2026-12-04 | **failed** (42/45; grader: Claude Opus 5.5, checked by hand) |
-| opre-zh-teszt (knowledge as of 2026-12-04) | Gemini (free plan), Gemini 4 | 2026-12-06 | all cases passed (33/33; checked by script and by hand) |
+| opre-zh-teszt (knowledge as of 2026-12-04) | Gemini (free plan), Gemini 4 | 2026-12-06 | **failed** (32/33; once it showed a wrong correct answer for one statement, so the score and the per-chapter tally were wrong too; 33/33 on the skill's previous version; checked by script and by hand) |
 
 A result applies to the version of the skill we tested. If a new version has come out since, or you use a different model, run the test yourself. If a system failed, don't base decisions on the skill's answers there. (In the ChatGPT tests of opre-kurzusinfo and opre-fogalmak, it read the skill from GitHub, not from an attached file.)
+
+So far, opre-zh-teszt has failed only in the evaluation. Every tested system showed the statements word for word, but sometimes the evaluation table had a wrong correct answer for a statement, and other times the model misread one of your answers or miscounted the totals. Then the score, the result and the list of chapters to review can be wrong too. In such a system you can practise with the statements, but don't rely on the evaluation.
 
 ### How the test works
 
